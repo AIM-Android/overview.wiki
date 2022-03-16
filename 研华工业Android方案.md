@@ -152,9 +152,153 @@ AppHub也支持将配置导出为.yaml文件，用户可共享文件实现一套
 * 安全设定：
 <img width="231" alt="image" src="https://user-images.githubusercontent.com/20899121/158547874-2cf13d0c-e448-4340-b2c3-3a672ac2e46c.png">
 
+图：DeviceStaging配置设备界面
+手机端的配置设定后，可以通过扫码的方式，快速将这些配置传递到Android设备端，在设备端生效。同样，设备端的用户是无法改变这些设定的。同时，手机端应用还可以保存这些配置，在需要的时候，可以调出配置文件，直接配置到需要需求设备。
+
+### 3.2.3开放二次开发接口
+如果客户觉得上述两种配置工具都不是能够很好满足，或者希望将配置功能集成到自己的解决方案中，那也可以选择开发私有的配置工具软件。SecurePolicySetting提供了SDK开发包，使用此SDK，客户可以开发满足自身需求的配置工具，同样可以操控SecurePolicySetting实现设备安全配置目的。
+
+###3.2.4应用场景
+SecurePolicySetting重在设备设定，按照目前的软件架构方式，它支持单一项和批量项的设定场景。但是结合用户场景，我们更推荐文件式（批量项）的设备配置方式或定制化的EMM（企业移动管理）企业级管理方案。
+所谓文件式配置，是指客户可以首先分析自身需求，罗列具体的配置要求；其次使用DeviceStaging/AppHub组合搭配不同的配置项，并创建相应的配置文件；最后将规划的配置文件处理后无差别地下发至目标设备群，达到对辖区内设备的统一设定管理。
+在EMM方案中，我们可以为客户定制系统，并预装SecurePolicySetting、预置配置文件，在设备首次开机后强制执行相关设定，这样所有的设备在使用阶段都可以保证有一样的配置，避免设备使用者对设备进行企业不允许的操作，这对企业管理设备而言安全性更高。目前，SecurePolicySetting已支持30余项设定，另有更多设定正在解锁中，未来对企业设备管理感兴趣的客户可以借助SecurePolicySetting EMM方案实现更多的功能。
+
+## 3.3Kiosk设定管理
+Kiosk管理工具可以将任意一个应用设置成开机全屏自动全屏启动，Android系统的状态栏和导航栏也会自动隐藏，如果设备工作在这种模式，我们就称为Kiosk模式。
+在日常生活中，也我们也可以看到很多设备工作在Kiosk模式，比如：自助机，数位广告机，导览设备，ATM机，POS收银机等等。还有一些我们平时见不到的场景，如果工厂产线，工业自动化现场的设备，一版也会工作在Kiosk模式，即开机就运行业务程序，而不是启动到系统的桌面。
+kiosk管理软件的功能：就是可以将客人第三方App，设置成为kiosk APP，开机后会自动启动该app，一般Kiosk应用场景对安全性要求也较高，所以，想要退出Kiosk模式，需要管理员输入正确密码才能退出。
+研华kiosk管理方案的功能及优势：
+* 可以将任意APP应用设置成Kiosk开机自动全屏启动应用，自动隐藏状态栏和导航栏
+* 提供基于Web浏览器的Kiosk应用，可制成Web应用URL访问白名单
+* 对管理工具，可根据需求设定密码；
+* 可以禁止卸载，安装App应用；
+* 可设置管理App应用白名单；
+* 可修改系统参数；
+管理工具主要界面如下:
+<img width="439" alt="image" src="https://user-images.githubusercontent.com/20899121/158548501-f0e24739-d7f5-43a1-9d64-c590ce12171b.png">
+在上图中，选择你需要设置成Kiosk模式的App进行设定即可，选择的App就可以开机自动全屏启动。
+如果是想开机直接打开浏览器，并访问某个网页，我们在Kiosk管理工具中内置了webview组件（Firefox, chrome等浏览器，无法自动隐藏浏览器自身的菜单，工具栏，导航栏等，所以无法做到真正的Kiosk）。通过我们内置的webview组件，可以做到真正的web Kiosk，相关操作如下：
+webview URL，点击下图中的WebStation Setup.
+<img width="448" alt="image" src="https://user-images.githubusercontent.com/20899121/158548549-989aba05-907b-4d1c-9b22-76d5bab933d8.png">
+输入你希望Webview默认访问的网页
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/20899121/158548604-48c78b7c-e5a1-442c-8869-7dcc9a7744e4.png">
+
+选中WebStation图标，将它设置为Kiosk应用，WebStation就会全屏显示，并展示刚才设定的网页。即使重启后，WebStation仍会自动全屏启动，并展示该网页。
+<img width="449" alt="image" src="https://user-images.githubusercontent.com/20899121/158548641-3f4f8eb3-1d77-4305-aecb-0deb6cec7441.png">
+这就是展示的效果，可以开到，已经看不到Android的桌面了，也看不到Android设备的状态栏和导航栏。
+<img width="449" alt="image" src="https://user-images.githubusercontent.com/20899121/158548682-2a8cbfe1-7e3c-4526-949d-9ed7fb36eab4.png">
+
+也可以设定其他应用作为Kiosk应用，比如设置第三方Firefox 作为kiosk APP，选中Firefox，点击Lock & Launch，就可以完成设定：
+<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158551397-3290f424-913c-49bf-9011-bc47a363bb69.png">
+<img width="447" alt="image" src="https://user-images.githubusercontent.com/20899121/158551398-be191c81-3b38-4445-aeec-22346869f5c7.png">
+一旦设定好以后，每次开机都会自动全屏启动，那万一要回退到到桌面，做一些操作，或者要修改设置另一个APP为Kiosk App，要如何退出呢？
+退出kiosk mode相关操作:
+屏幕左上角，从左往右拉，并持续一秒以上的手势，会触发退出kiosk mode的处理程序，弹出输入密码的对话框。
+<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158551445-bd6c8ab8-da79-44be-83c1-6d518ef69738.png">
+输入正确密码后，就可以退出。密码可以有管理员设置和修改。
+<img width="455" alt="image" src="https://user-images.githubusercontent.com/20899121/158551525-4c3d6a85-0626-496c-bc20-9a1f312ac94e.png">
+如果需要远程设定和控制设备的Kiosk模式，我们提供的AppHub远程设备管理方案可以满足你的需求，详细参见第4章。
+
+## 3.4远程桌面
+你有没有遇到过需要远程操作Android设备的需求呢？其实一般Android手机的用户，应该是没有这样的需求，因为手机是个人的私密设备，应该是不希望有人可以远程连接到你的手机上来，但如有是工业Android设备，其实远程桌面这种需求还是比较常见的，有了远程桌面功能，就可以远程操作设备，出现问题时，也可以远程来解决问题，当Android系统本身，并没有这样的功能，而且，作为工业Android系统，远程桌面的安全性，也是必须要考虑的，如果你有这样的需求，那刚好，研华工业Android系统内置了Android Agent，Android Agent集成了这种远程桌面功能。
+你在Android Agent App主界面可以看到的Remote  Assistance选项，这正是我们的远程桌面功能，如下图：
+<img width="447" alt="image" src="https://user-images.githubusercontent.com/20899121/158551669-189ff197-2097-4d8a-97e2-06b8fc8437ed.png">
+进入该功能页面后你可以看到一个Switch开关让你去开启远程桌面功能。
+<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158551711-0858a69e-0079-43f2-8e58-7dbdab0f6a21.png">
+当你打开Switch后会看到一个Address和Password的信息。Address是远程客户端连接你的设备时需要访问的地址，Password是一个随机密码，当你通过客户端访问这个设备时需要你提供该密码，这样也保证了设备的安全性。
+<img width="455" alt="image" src="https://user-images.githubusercontent.com/20899121/158551783-c8e0a7b5-0b7a-4b76-a5d7-b1d148647dbd.png">
+通过上面在设备端打开远程协助功能后，你就可以通过在任意的远程设备上，通过VNC 客户端来访问该设备了（我们的远程桌面功能是基于标准VNC协议的），当然，VNC 客户端程序需要和设备在同一个网络内。VNC 客户端程序有很多种，我们推荐使用的VNC Viewer。如下先在VNC Viewer的页面输入设备端提供的地址。
+<img width="438" alt="image" src="https://user-images.githubusercontent.com/20899121/158551819-23f654d8-2107-4cd4-a4c7-8e7934eb3cdc.png">
+点击回车，你就可以看到下面画面，请在输入框中输入设备端提示的密码信息。
+<img width="366" alt="image" src="https://user-images.githubusercontent.com/20899121/158551865-ac0108bb-adf8-4b6b-b5b2-b1490fbe939d.png">
+最后点击OK按键，你就可以看到远程设备的画面并可以对它进行操作了。
+<img width="454" alt="image" src="https://user-images.githubusercontent.com/20899121/158551923-8371b513-ccc4-43a4-884e-e4b7a301eb3b.png">
+
+如果你需要跨网络的VNC远程桌面，推荐使用我们的AppHub远程设备管理方案，在该方案中，提供了基于web的远程桌面方案，在远程设备上，只要通过浏览器，就可以远程访问Android系统，详细请参考第四章介绍。
+
+## 3.5屏幕异常检测
+在生活中我们经常见到很多无人值守的动态播放动画的广告机。但是你有没有遇到这种问题，就是广告机死机了或者广告画面卡住了。设备管理者不可能实时盯着每台设备来判断广告机是否正常工作，视频广告是否还在实时正常播放，所以出现问题之后会很难立即发现，即使有人上报故障后，也能难第一时间解决问题，通常也需要跑到现象进行处理。但是如果设备安装了我们的屏幕异常检测应用就很容发现这种问题，并且结合AppHub功能，就可以远程将问题解决掉。
+我们的屏幕异常检测应用可以通过抓取设备画面然后进行算法比较来辨别出设备播放的视频是否还在正常继续播放。如果发现播放异常就会将异常信息报告到AppHub Server或者AppHub手机应用，这样工作人员就很容易第一时间获取到设备动画播放异常的事件，然后就可以通过AppHub Server在远程查看问题原因，远程就可以将问题解决掉。
+该屏幕异常检测方案开放整合接口，也可以跟客户的解决方案进行整合。在客户方案中实现屏幕异常检测功能。
+关于AppHub远程设备管理，请参考第四章节。
+## 3.6串口测试工具
+在工业设备中经常离不开串口，我们见到的工业产品也都会包含串口接口。在Windows/Linux系统下会有很多非常好用的串口工具方便我们去使用设备的串口。但是在Android系统中我们很少遇到这样的App，所以对Android设备的串口使用起来会很不方便。针对这个问题我们开发了一款可以在Android系统下运行的串口工具，来方便客户对Android设备的串口应用和测试。
+工具分为两种工作模式，一种是通用的串口通信模式，一种的Loopback自测模式，这个在App的UI中进行选择。下面是App的主界面：
+<img width="454" alt="image" src="https://user-images.githubusercontent.com/20899121/158552075-d97ca61f-3c79-4f9f-b162-149d0fafb677.png">
+
+用户可以在COM Port栏位来选择想要操控的串口节点，可以在Baud Rate栏位选择发送和接收数据时波特率，然后再通过单选框中的Common, Loopback来选择app的工作模式。当前画面是Common工作模式，该模式主要用户串口的通信。在该工作模式下，用户需要将设备的串口与其他设备的串口连接起来，并且设备相同的波特率，然后点击Open按键就可以打开串口并于对方设备串口建立连接。然后就可以在Receive Windows窗口接收到对方串口发送过来的数据。并且也可以在Send Windows窗口写下自己需要发送的数据然后通过点击Send按键将数据通过串口发送到对方。如果需要重新写数据则点击Clean按键可以清除Send Windows中的内容。
+下面是画面是LoopBack工作模式，该模式主要用于对当前设备的串口进行自测，来检测当前设备的串口功能是否正常。在该工作模式下，需要将需要测试的串口先接入LoopBack（即将设备串口的Rx和Tx对接）。然后选择COM Port和Baud Rate，接着点击Open按键打开串口，最后点击Start Loopback Test 按键开始测试。在画面中会显示发送数据字据节数，接收数据字节数，丢失数据字节数，和损坏数据字节数。如果Lost Bytes和Corrupted Bytes的计数不为零说明接发数据存在问题。
+<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158552150-e005b1de-c744-4c95-8261-7f05d82e4952.png">
+
+## 3.7设备异常检测工具
+可在应用现场，一键检测CPU负载,内存使用情况，网络，外设，Apps等系统状态信息，帮助客人快速定位问题，同时可以导出检测日志，发送给专业人员进行分析。
+从下图，可以快速了解系统检测结果，右侧显示红色，表示该检测项出现问题：
+<img width="457" alt="image" src="https://user-images.githubusercontent.com/20899121/158552214-bb4ecc09-e593-4261-8b75-f60f73f32f49.png">
+对于system选项，点击可以查看系统的详细信息，比如当前CPU负载，内存使用情况，以及系统版本等一些系统系统信息。
+<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552245-672d3fed-18ca-49ca-b9dd-a05469f05166.png">
+关于网络信息，可以显示网络的基本情况，包括IP地址，MAC地址，连接状态等等。
+<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158552296-9e352f52-dc7f-4543-b2fb-7811005305c2.png">
+
+关于Peripherals周边的检测，可以检测USB外设的相关连接情况。
+在App页面，可以检测每个APP当前的运行情况，CPU和内存的占用情况等信息。
+<img width="457" alt="image" src="https://user-images.githubusercontent.com/20899121/158552377-51ee71e1-de52-4f03-a230-afed8a9df3b6.png">
+该异常检测工具还提供检测规则的设定，设定检测规则后，若有异常，会有警告信息：
+CPU,内存，网络等检测规则设定如下图：
+<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552442-123016e8-eee6-4f2d-a4ff-06731ebc26f0.png">
+外设，App应用检测规则设定如下图，可以设定需要监控的USB外设和App应用，当外设断开或APP停止时，会发生报警信息。
+<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552510-6b2fd24c-5bce-4a77-b275-09aab1fe3a7f.png">
+后续会持续完善，将异常事件和log上传FTP，或者发送邮件到管理员邮箱等。
 
 # 4.研华工业Android设备云边协同解决方案
-
+工业Android系统和手机等消费电子类产品不同，在物联网的今天，通常是很多设备和云端解决方案，功能组成整体解决方案。所有远程设备管理，OTA，数据上云等解决方案，也有较多的需求，接下来，我们介绍Android设备云边协同的相关方案AppHub，不过这里要特别说明一下，云端方案不是免费的，是需要收费的，通过研华Marketplace进行购买。
+## 4.1 Android远程设备管理系统AppHub
+研华提供WISE-IoTSuite/AppHub（后面简称AppHub）远程设备和系统管理方案，支持远程管理Windows，Linux和Android系统。不过这里只谈Android相关。
+<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158552659-e6343795-1bcd-409e-b6d9-9c1988ef6646.png">
+针对Android设备，AppHub可以帮助客户远程管理Android设备，提升运维效率，提高生产力， 让你可以一站式远程管理和配置Android设备。详细请参考WISE-IoTSuite/AppHub文档，主要有如下功能：
+* 零接触设备上云
+** 扫码注册
+** 导入配置文件和连线信息
+支持设备分组和批量操作
+¡设备分组
+¡批量设定，控制，OTA
+远程应用管理和OTA
+¡应用程序远程打开和关闭
+¡应用程序黑白名单设定
+¡应用程序远程禁止和使能
+¡应用程序远程安装，卸载，升级
+远程Android系统升级
+¡Android系统的远程升级
+远程设备状态实时监控
+¡CPU，内存，硬盘，电池等状态远程监控
+¡应用运行状态的远程监控
+¡USB外设状态的远程监控
+¡远程设备参数设定
+¡远程定时关机和重启
+¡Dashboard总体监控设备状态
+异常报警和定位
+¡软硬件状态异常报警
+¡手机端接收报警信息
+¡报警阈值自设定
+¡异常自动定位
+¡系统日志远程抓取
+Kiosk模式设定
+¡设置应用开机自动全屏运行
+¡浏览器Kiosk模式运行，并访问设定页面
+¡退出模式密码保护
+企业级安全远程设定
+¡密码规则设定，锁屏安全设定
+¡禁用USB设备，摄像头
+¡禁止截屏
+¡阻止外部数据传输
+¡WIFI白名单和密码管理
+¡禁止卸载，安装应用
+基于web的远程桌面
+¡远程桌面直接操控设备
+¡支持内网穿透访问
+基于地图的设备定位
+¡支持地图显示设备位置
+¡支持问题设备在地图中的位置标识
+AppHub管理软件，基于浏览器访问，通过浏览器，就可以实现对Android设备的远程管理，其主界面如下：
 # 5.研华工业Android成功案例
 # 6.共创研华工业Android领先方案
 基于上面的技术方案，研华以开放利他的态度，希望跟合作伙伴一起，通过共创模式推动Android的发展和在各产业的应用落地，让研华工业Android方案成为工业界Android的领先解决方案。<br>
