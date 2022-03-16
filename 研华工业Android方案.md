@@ -62,11 +62,13 @@ Android系统已经是当今世界使用最为广泛的操作系统，在手机�
 * RFID
 * Vehicle Docking Station(CAN, 串口，GPIO,GPS...)
 Android可以支持的外设种类和模块不限于上面所列，如果你采用研华产品，我们也提供客制化支持服务。
+
 (2)研华MRM (Mobile Resource Management) SDK开发包
 MRM开发包提供了各种API，包括电源管理，DIO，CAN，显示等等，请参考下列网址，获取MRM相关详细说明和参考代码：
 MRM开发文档：https://github.com/AIM-Android/MrmSdk/wiki
 MRM开发参考代码：https://github.com/AIM-Android/MrmSdk
 MRM开发包需要配套的硬件支持，如果有相关需求，可以联系当地销售，了解详细情况。
+
 (3)研华扫码枪SDK开发包
 支持Newland EM 2096 and Honeywell n3680
 支持基于SDK开发（广播消息）
@@ -74,6 +76,7 @@ MRM开发包需要配套的硬件支持，如果有相关需求，可以联系�
 提供ScannerWedge应用对扫码枪进行配置
 提供基于SDK的开发包和参考源码：
 详细说明和参考代码：https://github.com/AIM-Android/ScannerWedgeSample
+
 (4)串口SDK
 Android上串口的SDK是标准的，可以参考 GitHub上的一些例子来开发串口应用程序。
 下面是github上面的android串口开发参考代码
@@ -116,6 +119,39 @@ https://github.com/cepr/android-serialport-api
 禁用相机、禁用截图功能、禁用自动密码填充、记录设备安全日志、屏幕自动旋转。
 禁用相机、截图、密码填充都可以保护设备数据安全，安全日志可以记录设备行为，便于了解设备运行情况，并进行异常情况分析。
 更多安全设定功能，正在持续增加中。
+
+### 3.2.2一站式配置管理工具
+研华SecurePolicySetting是一个无UI界面的后台服务程序，它需要搭配其它的配置工具软件完成设备的设定工作。目前，我们已经提供了两种方案来与SecurePolicySetting交互完成相关设定动作，如下图：
+<img width="446" alt="image" src="https://user-images.githubusercontent.com/20899121/158547301-3dba85ec-5f6c-418f-a01c-c17a910807aa.png">
+图：设备安全管理方案
+从上图，可以看到，有两种方式，可以来对Android设备进行企业级安全设定，客户可以根据需求选择适合的方案：
+一种是结合AppHub远程设备管理方案，从远端对Android设备进行安全设定
+一种是通过手机APP，通过扫码方式，直接对手边的设备进行安全设定
+1)基于AppHub的远程设定方案
+AppHub是一套远程设备管理系统，有很多功能，安全设定只是它其中一个功能，详细了解可以查看第四章内容，AppHub需要部署一个AppHub的服务器，服务器可以集中管理很多Android设备，管理员通过浏览器访问AppHub服务器，就可以实现对Android设备的管理，对于安全设定功能，也是一样，管理人员通过网页方式，在网页上进行安全设定，然后将安全设定远程推送到Android设备上，当然这里有个前提，就是Android设备需要安装Agent客户端软件，和AppHub服务器建立网络连接，从而实现远程配置设备的目的。
+AppHub也支持将配置导出为.yaml文件，用户可共享文件实现一套配置在多台设备间复刻的效果，非常适合同一企业内或同一类型设备的配置需求。通过AppHub,也可以实现对Android设备的批量设置。
+下面是针对Android平台已经实现的功能，用户可以通过访问AppHub网页，在网页上对设备进行设定，相关功能设定界面如下：
+* 网络相关设定
+<img width="444" alt="image" src="https://user-images.githubusercontent.com/20899121/158547436-8699296f-50ff-4ae6-91ae-020f1e0c71be.png">
+
+* 系统相关设定
+<img width="442" alt="image" src="https://user-images.githubusercontent.com/20899121/158547556-4ca41d9e-9977-4549-9e23-1384f8c62dfa.png">
+
+* 安全相关设定
+<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158547642-db49d4ff-3ebd-427f-aeec-f1c814a7e910.png">
+通过网页端的设定，就可以将这些配置推送到设备，在设备端起效，设备端的用户则无法改变这些设定和安全策略。
+
+2)基于手机APP的现场设定方案
+手机App能够设定的选项和Web设定是一样的，只是不需要搭建一个集中的服务器，只需要借助一个Android手机，安装一个App, 就可以安装的对工业Android设备进行安全设定和配置，非常方案，但无法做远程配置设备，一定要手机和设备在同一个网络内。相关配置界面如下：
+* 网络配置：
+<img width="229" alt="image" src="https://user-images.githubusercontent.com/20899121/158547763-f15586d7-7e00-4329-8dce-2acf501e7bb2.png">
+
+* 系统配置：
+<img width="221" alt="image" src="https://user-images.githubusercontent.com/20899121/158547813-fc713f1c-3144-4002-aeb5-ea0b6ce5fe31.png">
+
+* 安全设定：
+<img width="231" alt="image" src="https://user-images.githubusercontent.com/20899121/158547874-2cf13d0c-e448-4340-b2c3-3a672ac2e46c.png">
+
 
 # 4.研华工业Android设备云边协同解决方案
 
