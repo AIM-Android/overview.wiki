@@ -70,12 +70,9 @@ Android系统已经是当今世界使用最为广泛的操作系统，在手机�
 Android可以支持的外设种类和模块不限于上面所列，如果你采用研华产品，我们也提供客制化支持服务。
 
 (2)研华MRM (Mobile Resource Management) SDK开发包
-MRM开发包提供了各种API，包括电源管理，DIO，CAN，显示等等，请参考下列网址，获取MRM相关详细说明和参考代码：
-
-MRM开发文档：https://github.com/AIM-Android/MrmSdk/wiki
-
-MRM开发参考代码：https://github.com/AIM-Android/MrmSdk
-
+MRM开发包提供了各种API，包括电源管理，DIO，CAN，显示等等，请参考下列网址，获取MRM相关详细说明和参考代码：<br>
+MRM开发文档：https://github.com/AIM-Android/MrmSdk/wiki<br>
+MRM开发参考代码：https://github.com/AIM-Android/MrmSdk<br>
 MRM开发包需要配套的硬件支持，如果有相关需求，可以联系当地销售，了解详细情况。
 
 (3)研华扫码枪SDK开发包
@@ -375,7 +372,9 @@ AppHub是研华WISE-Core团队开发的设备管理方案，另外，研华EIOT�
 ## 4.2 Android应用商店方案AppHub Repo
 研华提供WISE-IoTSuite/AppHub Repo(后面简称AppHub Repo)私有应用软件仓库方案，可以管理Windows，Linux和Android平台的各种软件包。
 AppHub Repo可以作为Android软件应用商店使用，管理员可以通过后台管理界面上传应用，OS更新包等到软件应用商店。应用商店可以对软件进行存储和版本管理。上传操作简单说明如下：
+
 <img width="454" alt="image" src="https://user-images.githubusercontent.com/20899121/158569754-e2060691-5927-406c-b836-6613c040c0dc.png">
+
 在这个管理后台，就可以实现Android应用的上传，下载，和应用的展示。详细使用方法可以参考AppHub使用手册。
 同时，AppHub Repo并提供了API，方便第三方进行整合，通过API，可以查询查询应用商店中的软件及其版本信息，也可以进行下载等操作。
 同时，我们基于AppHub Repo，就有开发对应的应用商店客户端，远程OTA方案等方案，所以，通过研华的应用商店方案，我们可以：
@@ -392,11 +391,15 @@ AppHub Repo可以作为Android软件应用商店使用，管理员可以通过�
 # 5.研华工业Android成功案例
 研华的工业Android方案已广泛应用于智慧零售，智慧医疗，车载，工业HMI等多种工业场景。下面是其中的几个应用案例：
 ## 5.1医院病房床头平板远程管理
+
 <img width="445" alt="image" src="https://user-images.githubusercontent.com/20899121/158569920-33401083-746f-423a-86b1-691e4a2ec052.png">
+
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158569932-d7b57ebf-4645-4c55-bad8-370e9f3d79b4.png">
 
 ## 5.2数位广告设备管理和远程推播
+
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158570015-5d835adc-e696-443e-bb03-e365170d0f10.png">
+
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158570031-b23b2815-c59b-440e-8a2f-f60d04794366.png">
 
 
