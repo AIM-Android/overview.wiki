@@ -177,23 +177,28 @@ kiosk管理软件的功能：就是可以将客人第三方App，设置成为kio
 * 可设置管理App应用白名单；
 * 可修改系统参数；
 管理工具主要界面如下:
+
 <img width="439" alt="image" src="https://user-images.githubusercontent.com/20899121/158548501-f0e24739-d7f5-43a1-9d64-c590ce12171b.png">
 
 在上图中，选择你需要设置成Kiosk模式的App进行设定即可，选择的App就可以开机自动全屏启动。
 如果是想开机直接打开浏览器，并访问某个网页，我们在Kiosk管理工具中内置了webview组件（Firefox, chrome等浏览器，无法自动隐藏浏览器自身的菜单，工具栏，导航栏等，所以无法做到真正的Kiosk）。通过我们内置的webview组件，可以做到真正的web Kiosk，相关操作如下：
 webview URL，点击下图中的WebStation Setup.
+
 <img width="448" alt="image" src="https://user-images.githubusercontent.com/20899121/158548549-989aba05-907b-4d1c-9b22-76d5bab933d8.png">
 
 输入你希望Webview默认访问的网页
+
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/20899121/158548604-48c78b7c-e5a1-442c-8869-7dcc9a7744e4.png">
 
 选中WebStation图标，将它设置为Kiosk应用，WebStation就会全屏显示，并展示刚才设定的网页。即使重启后，WebStation仍会自动全屏启动，并展示该网页。
 <img width="449" alt="image" src="https://user-images.githubusercontent.com/20899121/158548641-3f4f8eb3-1d77-4305-aecb-0deb6cec7441.png">
 
 这就是展示的效果，可以开到，已经看不到Android的桌面了，也看不到Android设备的状态栏和导航栏。
+
 <img width="449" alt="image" src="https://user-images.githubusercontent.com/20899121/158548682-2a8cbfe1-7e3c-4526-949d-9ed7fb36eab4.png">
 
 也可以设定其他应用作为Kiosk应用，比如设置第三方Firefox 作为kiosk APP，选中Firefox，点击Lock & Launch，就可以完成设定：
+
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158551397-3290f424-913c-49bf-9011-bc47a363bb69.png">
 
 <img width="447" alt="image" src="https://user-images.githubusercontent.com/20899121/158551398-be191c81-3b38-4445-aeec-22346869f5c7.png">
@@ -201,6 +206,7 @@ webview URL，点击下图中的WebStation Setup.
 一旦设定好以后，每次开机都会自动全屏启动，那万一要回退到到桌面，做一些操作，或者要修改设置另一个APP为Kiosk App，要如何退出呢？
 退出kiosk mode相关操作:
 屏幕左上角，从左往右拉，并持续一秒以上的手势，会触发退出kiosk mode的处理程序，弹出输入密码的对话框。
+
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158551445-bd6c8ab8-da79-44be-83c1-6d518ef69738.png">
 
 输入正确密码后，就可以退出。密码可以有管理员设置和修改。
@@ -251,17 +257,21 @@ webview URL，点击下图中的WebStation Setup.
 <img width="457" alt="image" src="https://user-images.githubusercontent.com/20899121/158552214-bb4ecc09-e593-4261-8b75-f60f73f32f49.png">
 
 对于system选项，点击可以查看系统的详细信息，比如当前CPU负载，内存使用情况，以及系统版本等一些系统系统信息。
+
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552245-672d3fed-18ca-49ca-b9dd-a05469f05166.png">
 
 关于网络信息，可以显示网络的基本情况，包括IP地址，MAC地址，连接状态等等。
+
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158552296-9e352f52-dc7f-4543-b2fb-7811005305c2.png">
 
 关于Peripherals周边的检测，可以检测USB外设的相关连接情况。
 在App页面，可以检测每个APP当前的运行情况，CPU和内存的占用情况等信息。
+
 <img width="457" alt="image" src="https://user-images.githubusercontent.com/20899121/158552377-51ee71e1-de52-4f03-a230-afed8a9df3b6.png">
 
 该异常检测工具还提供检测规则的设定，设定检测规则后，若有异常，会有警告信息：
 CPU,内存，网络等检测规则设定如下图：
+
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552442-123016e8-eee6-4f2d-a4ff-06731ebc26f0.png">
 
 外设，App应用检测规则设定如下图，可以设定需要监控的USB外设和App应用，当外设断开或APP停止时，会发生报警信息。
@@ -274,10 +284,11 @@ CPU,内存，网络等检测规则设定如下图：
 ## 4.1 Android远程设备管理系统AppHub
 研华提供WISE-IoTSuite/AppHub（后面简称AppHub）远程设备和系统管理方案，支持远程管理Windows，Linux和Android系统。不过这里只谈Android相关。
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158552659-e6343795-1bcd-409e-b6d9-9c1988ef6646.png">
+
 针对Android设备，AppHub可以帮助客户远程管理Android设备，提升运维效率，提高生产力， 让你可以一站式远程管理和配置Android设备。详细请参考WISE-IoTSuite/AppHub文档，主要有如下功能：
 * 零接触设备上云
-> 扫码注册
-> 导入配置文件和连线信息
+    -   扫码注册
+    -   导入配置文件和连线信息
 
 * 支持设备分组和批量操作
 > 设备分组
