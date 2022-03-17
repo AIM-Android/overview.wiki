@@ -1,7 +1,7 @@
 # 1. Overview of Industrial Android
 The Android OS is already the most widely used operating system in the world today, in some consumer electronic products such as mobile phones and tablets, to dominate, due to its strong ecology, friendly UI interface, convenient control, extensive support for 5G, WIFI and other modules, as well as open source and free, in recent years, the industrial industry to Android The demand for the system is also increasing, and the Android system has been more and more widely used in industry-related products, and its importance has become increasingly prominent. Especially in retail, industrial HMI, smart healthcare, logistics and other industries, the demand for industrial Android has exploded.
 
-<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158570412-7f298d44-b43a-4ac3-bfaf-563fe67db4cd.png">
+![image](https://user-images.githubusercontent.com/20899121/158743787-2b9675c3-7c4f-4c1f-9b0e-52ef814d2051.png)
 
 But in actual use, because the industrial industry application scenarios and mobile phones and other terminal equipment use scenarios are very different, our customers in the industry to use Android have encountered some native Android can not meet the function, the need to modify the Android system, customized, in order to better use the industrial site. However, for upper-level developers, they are generally more familiar with the business logic of upper-level application development and industry, and they know very little about the development of the underlying and framework layers of Android, and it is difficult to transform the system according to industrial needs, which has also become a pain point that the Android system must solve in industrial applications. It can be said that to create an Android system suitable for industrial application scenarios, there is a very large urgent need for the current industrial Android application.
 
@@ -35,7 +35,8 @@ One-stop industrial Android solution, according to the application requirements 
 * Open data migration to the cloud and cloud-side collaboration solutions
 
 ## 2.3 System Architecture
-<img width="455" alt="image" src="https://user-images.githubusercontent.com/20899121/158542022-32c44a29-686b-4e57-8418-46ed40e4d282.png">
+![image](https://user-images.githubusercontent.com/20899121/158743394-dacbf80f-661a-4585-a3f6-95bbbdea1301.png)
+
 
 ## 2.4 Support for hardware products
 The Android software solution introduced later can theoretically support all Advantech Android products, and has been tested and validated on a variety of Advantech Android products, including X86, NXP iMX6/iMX8, Rockchip Rk3288/3399, QUALCOMM and some other platforms are supported.
@@ -62,7 +63,7 @@ Advantech Industrial Android solutions can meet the following usage scenarios an
 * Scenarios where remote device monitoring and management need to be done
 * Scenarios where data migration to the cloud is required based on android system
 
-<img width="452" alt="image" src="https://user-images.githubusercontent.com/20899121/158544823-a77f9efd-24ff-41d4-9484-33627c95d46a.png">
+![image](https://user-images.githubusercontent.com/20899121/158743907-c16db883-97dd-41dd-8205-522200627886.png)
 
 # 3. Android device-side value-added scheme
 ## 3.1 Industrial Peripheral Support and Development Kits
