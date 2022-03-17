@@ -63,7 +63,7 @@ Advantech Industrial Android solutions can meet the following usage scenarios an
 * Scenarios where remote device monitoring and management need to be done
 * Scenarios where data migration to the cloud is required based on android system
 
-![image](https://user-images.githubusercontent.com/20899121/158743907-c16db883-97dd-41dd-8205-522200627886.png)
+![image](https://user-images.githubusercontent.com/20899121/158744138-d5cc554f-6591-4ef2-9db1-2416134de7d9.png)
 
 # 3. Android device-side value-added scheme
 ## 3.1 Industrial Peripheral Support and Development Kits
@@ -114,42 +114,40 @@ In addition, SecurePolicySetting can also combine the Advantech AppHub remote de
 ### 3.2.1 Setting Items
 Advantech enterprise security settings can set many security options, and continue to increase and improve, and currently support the following security settings:
 
-1) Bluetooth
+* Bluetooth<br>
 Turn On and off Bluetooth, disable Bluetooth function.
 Disabling the Bluetooth function can disable the device Bluetooth in any way, and Bluetooth transmission is no longer a security risk for device data.
 
-2) WiFi
+* WiFi<br>
 Turn on and off WiFi, disable WiFi, lock to specified WiFi, etc.
 Locking the WiFi guarantees that the device is always connected to the target WiFi and cannot be switched.
 
-3) USB
+* USB<br>
 Disable USB transfer.
 It is possible to disable the acquisition of device internal data through USB to protect the security of device data.
 
-4) Positioning
+* Positioning<br>
 Turn on targeting and disable targeting.
 
-5) ADB
+* ADB<br>
 Turn on ADB and disable ADB.
 Turning on ADB puts the device into developer mode for developers to operate, and disabling ADB prevents the device from being turned on in any way to take deep control of the device.
 
-6) Lock screen page
+* Lock screen<br>
 Minimum complexity requirements for lock screen passwords, minimum length requirements for lock screen passwords, Disable unlocking by trusted agents, Suppress notifications, And set unlock methods.
-
 The purpose is to improve the quality of the lock screen password, disable other clever unlocking methods, and protect the security of the device by raising the unlock threshold.
 
-7) Screen timeout
-
+* Screen timeout<br>
 Set the timeout, set an optional timeout range, and disable modification of the timeout.
 You can pin the device lock screen timeout to a value or range.
 
-8) Volume and backlighting
+* Volume and backlighting<br>
 Adjust volume, Disable volume adjustment, Disable microphone and mute, Adjust backlight, Auto backlight.
 
-9) Time zone
+* Time zone<br>
 Automatic time zones and times, Disable time zone and time modification.
 
-10) Miscellaneous
+* Others<br>
 Disable camera, disable screenshots, disable auto-password filling, record device security logs, auto-rotate screen.
 
 Disabling cameras, screenshots, and password padding can protect device data security, and security logs can record device behavior, which is convenient for understanding the operation of the device and analyzing abnormal conditions.
@@ -159,7 +157,7 @@ More safety settings are being added.
 ### 3.2.2 One-stop configuration management tool
 Advantech SecurePolicySetting is a background service program without a UI interface, which needs to be combined with other configuration tool software to complete the device setting work. At present, we have provided two solutions to interact with SecurePolicySetting to complete the relevant setting actions, as shown in the following figure:
 
-<img width="446" alt="image" src="https://user-images.githubusercontent.com/20899121/158547301-3dba85ec-5f6c-418f-a01c-c17a910807aa.png">
+![image](https://user-images.githubusercontent.com/20899121/158547301-3dba85ec-5f6c-418f-a01c-c17a910807aa.png)
 
 Figure: Device security management scenario
 
@@ -178,15 +176,15 @@ The following are the functions that have been implemented for the Android platf
 
 * Network-related settings
 
-<img width="444" alt="image" src="https://user-images.githubusercontent.com/20899121/158547436-8699296f-50ff-4ae6-91ae-020f1e0c71be.png">
+![image](https://user-images.githubusercontent.com/20899121/158547436-8699296f-50ff-4ae6-91ae-020f1e0c71be.png)
 
 * System-related settings
 
-<img width="442" alt="image" src="https://user-images.githubusercontent.com/20899121/158547556-4ca41d9e-9977-4549-9e23-1384f8c62dfa.png">
+![image](https://user-images.githubusercontent.com/20899121/158547556-4ca41d9e-9977-4549-9e23-1384f8c62dfa.png)
 
 * Safety-related settings
 
-<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158547642-db49d4ff-3ebd-427f-aeec-f1c814a7e910.png">
+![image](https://user-images.githubusercontent.com/20899121/158547642-db49d4ff-3ebd-427f-aeec-f1c814a7e910.png)
 
 Through the settings on the web side, these configurations can be pushed to the device, and the device side can be effective, and the user on the device side cannot change these settings and security policies.
 
@@ -196,15 +194,15 @@ Mobile app can set the options and web settings are the same, but do not need to
 
 * Network configuration:
 
-<img width="229" alt="image" src="https://user-images.githubusercontent.com/20899121/158547763-f15586d7-7e00-4329-8dce-2acf501e7bb2.png">
+![image](https://user-images.githubusercontent.com/20899121/158547763-f15586d7-7e00-4329-8dce-2acf501e7bb2.png)
 
 * System configuration:
 
-<img width="221" alt="image" src="https://user-images.githubusercontent.com/20899121/158547813-fc713f1c-3144-4002-aeb5-ea0b6ce5fe31.png">
+![image](https://user-images.githubusercontent.com/20899121/158547813-fc713f1c-3144-4002-aeb5-ea0b6ce5fe31.png)
 
 * Security settings:
 
-<img width="231" alt="image" src="https://user-images.githubusercontent.com/20899121/158547874-2cf13d0c-e448-4340-b2c3-3a672ac2e46c.png">
+![image](https://user-images.githubusercontent.com/20899121/158547874-2cf13d0c-e448-4340-b2c3-3a672ac2e46c.png)
 
 Figure: DeviceStaging configures the device interface
 
@@ -238,32 +236,32 @@ Functions and benefits of Advantech kiosk management solution:
 
 The main interface of the management tool is as follows:
 
-<img width="439" alt="image" src="https://user-images.githubusercontent.com/20899121/158548501-f0e24739-d7f5-43a1-9d64-c590ce12171b.png">
+![image](https://user-images.githubusercontent.com/20899121/158548501-f0e24739-d7f5-43a1-9d64-c590ce12171b.png)
 
 In the above figure, select the App you need to set to Kiosk mode to set it, and the selected App can start automatically full screen.
 
 If you want to open the browser directly and visit a web page, we have built a webview component into the Kiosk management tool (Firefox, chrome and other browsers, can not automatically hide the browser's own menus, toolbars, navigation bars, etc., so it is impossible to do the real Kiosk). Through our built-in webview component, you can do a real web Kiosk, the relevant operations are as follows:
 
 Webview URL, click WebStation Setup in the image below
-<img width="448" alt="image" src="https://user-images.githubusercontent.com/20899121/158548549-989aba05-907b-4d1c-9b22-76d5bab933d8.png">
+![image](https://user-images.githubusercontent.com/20899121/158548549-989aba05-907b-4d1c-9b22-76d5bab933d8.png)
 
 Enter the web page that you want Webview to visit by default
 
-<img width="468" alt="image" src="https://user-images.githubusercontent.com/20899121/158548604-48c78b7c-e5a1-442c-8869-7dcc9a7744e4.png">
+![image](https://user-images.githubusercontent.com/20899121/158548604-48c78b7c-e5a1-442c-8869-7dcc9a7744e4.png)
 
 Select the WebStation icon and set it to the Kiosk app, and WebStation will display it in full screen and display the web page you just set up. Even after restarting, WebStation will automatically start full screen and display the webpage.
 
-<img width="449" alt="image" src="https://user-images.githubusercontent.com/20899121/158548641-3f4f8eb3-1d77-4305-aecb-0deb6cec7441.png">
+![image](https://user-images.githubusercontent.com/20899121/158548641-3f4f8eb3-1d77-4305-aecb-0deb6cec7441.png)
 
 This is the effect of the display, you can open to, you can no longer see the Android desktop, nor can you see the status bar and navigation bar of the Android device.
 
-<img width="449" alt="image" src="https://user-images.githubusercontent.com/20899121/158548682-2a8cbfe1-7e3c-4526-949d-9ed7fb36eab4.png">
+![image](https://user-images.githubusercontent.com/20899121/158548682-2a8cbfe1-7e3c-4526-949d-9ed7fb36eab4.png)
 
 You can also set other applications as Kiosk applications, such as setting third-party Firefox as a kiosk APP, select Firefox, click Lock & Launch, you can complete the setting:
 
-<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158551397-3290f424-913c-49bf-9011-bc47a363bb69.png">
+![image](https://user-images.githubusercontent.com/20899121/158551397-3290f424-913c-49bf-9011-bc47a363bb69.png)
 
-<img width="447" alt="image" src="https://user-images.githubusercontent.com/20899121/158551398-be191c81-3b38-4445-aeec-22346869f5c7.png">
+![image](https://user-images.githubusercontent.com/20899121/158551398-be191c81-3b38-4445-aeec-22346869f5c7.png)
 
 Once set, every time you boot it will automatically start full screen, so if you have to fall back to the desktop, do some operations, or modify the setting of another APP as Kiosk App, how to quit?
 
@@ -271,11 +269,11 @@ Exit kiosk mode-related operations:
 
 The gesture in the upper left corner of the screen, pulling from left to right, and lasting more than a second, triggers the handler that exits kiosk mode, bringing up a dialog box for entering the password.
 
-<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158551445-bd6c8ab8-da79-44be-83c1-6d518ef69738.png">
+![image](https://user-images.githubusercontent.com/20899121/158551445-bd6c8ab8-da79-44be-83c1-6d518ef69738.png)
 
 Once you have entered the correct password, you can exit. Passwords can be set and modified by administrators.
 
-<img width="455" alt="image" src="https://user-images.githubusercontent.com/20899121/158551525-4c3d6a85-0626-496c-bc20-9a1f312ac94e.png">
+![image](https://user-images.githubusercontent.com/20899121/158551525-4c3d6a85-0626-496c-bc20-9a1f312ac94e.png)
 
 If you need to remotely set up and control the Kiosk mode of the device, we provide AppHub remote device management solutions to meet your needs, see Chapter 4 for details.
 
@@ -284,27 +282,27 @@ Have you ever encountered the need to operate your Android device remotely? In f
 
 You can see the Remote Assistance option on the main interface of the Android Agent App, which is exactly what our remote desktop features are, as shown below:
 
-<img width="447" alt="image" src="https://user-images.githubusercontent.com/20899121/158551669-189ff197-2097-4d8a-97e2-06b8fc8437ed.png">
+![image](https://user-images.githubusercontent.com/20899121/158551669-189ff197-2097-4d8a-97e2-06b8fc8437ed.png)
 
 Once you're on the feature page, you'll see a Switch switch that lets you turn on the remote desktop feature.
 
-<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158551711-0858a69e-0079-43f2-8e58-7dbdab0f6a21.png">
+![image](https://user-images.githubusercontent.com/20899121/158551711-0858a69e-0079-43f2-8e58-7dbdab0f6a21.png)
 
 When you open Switch, you'll see a Message for Address and Password. Address is the address that the remote client needs to access when connecting to your device, password is a random password, when you access the device through the client, you need to provide this password, which also ensures the security of the device.
 
-<img width="455" alt="image" src="https://user-images.githubusercontent.com/20899121/158551783-c8e0a7b5-0b7a-4b76-a5d7-b1d148647dbd.png">
+![image](https://user-images.githubusercontent.com/20899121/158551783-c8e0a7b5-0b7a-4b76-a5d7-b1d148647dbd.png)
 
 After turning on the remote assistance function on the device side above, you can access the device through the VNC client on any remote device (our remote desktop function is based on the standard VNC protocol), of course, the VNC client program needs to be in the same network as the device. There are many kinds of VNC client programs, and we recommend using the VNC Viewer. Enter the address provided on the device side of the VNC Viewer page below.
 
-<img width="438" alt="image" src="https://user-images.githubusercontent.com/20899121/158551819-23f654d8-2107-4cd4-a4c7-8e7934eb3cdc.png">
+![image](https://user-images.githubusercontent.com/20899121/158551819-23f654d8-2107-4cd4-a4c7-8e7934eb3cdc.png)
 
 Click Enter, you can see the following screen, please enter the password information prompted by the device in the input box.
 
-<img width="366" alt="image" src="https://user-images.githubusercontent.com/20899121/158551865-ac0108bb-adf8-4b6b-b5b2-b1490fbe939d.png">
+![image](https://user-images.githubusercontent.com/20899121/158551865-ac0108bb-adf8-4b6b-b5b2-b1490fbe939d.png)
 
 Finally, click the OK button and you will be able to see the screen of the remote device and operate it.
 
-<img width="454" alt="image" src="https://user-images.githubusercontent.com/20899121/158551923-8371b513-ccc4-43a4-884e-e4b7a301eb3b.png">
+![image](https://user-images.githubusercontent.com/20899121/158551923-8371b513-ccc4-43a4-884e-e4b7a301eb3b.png)
 
 If you need cross-network VNC remote desktop, it is recommended to use our AppHub remote device management solution, in which a web-based remote desktop solution is provided, on the remote device, as long as it is through the browser, you can remotely access the Android system, please refer to Chapter 4 for details.
 
@@ -322,45 +320,45 @@ In industrial equipment, it is often inseparable from the serial port, and the i
 
 The tool is divided into two working modes, one is the general serial communication mode, and the other is the Loopback self-test mode, which is selected in the APP UI. Here is the main interface of the app:
 
-<img width="454" alt="image" src="https://user-images.githubusercontent.com/20899121/158552075-d97ca61f-3c79-4f9f-b162-149d0fafb677.png">
+![image](https://user-images.githubusercontent.com/20899121/158552075-d97ca61f-3c79-4f9f-b162-149d0fafb677.png)
 
 Users can select the serial port node they want to control in the COM Port column, select the baud rate when sending and receiving data in the Baud Rate column, and then select the working mode of the app through Common and Loopback in the radio box. The current screen is the Common working mode, which mainly communicates with the user serial port. In this working mode, the user needs to connect the serial port of the device with the serial port of other devices, and the device has the same baud rate, and then click the Open button to open the serial port and establish a connection with the serial port of the other device. Then you can receive the data sent by the other party's serial port in the Recover Windows window. And you can also write down the data you need to send in the Send Windows window and then send the data to each other through the serial port by clicking the Send button. If you need to rewrite the data, tapping the Clean button can clear the contents of Send Windows.
 
 The following picture is the LoopBack working mode, which is mainly used to self-test the serial port of the current device to detect whether the serial port function of the current device is normal. In this working mode, the serial port that needs to be tested needs to be connected to LoopBack (that is, the Rx and Tx of the device serial port are connected first). Then select COM Port and Baud Rate, then click the Open button to open the serial port, and finally click the Start Loopback Test button to start the test. The number of data pieces sent, bytes of received data, bytes of lost data, and bytes of corrupted data are displayed. If the counts of Lost Bytes and Corrupted Bytes are not zero, there is a problem with the incoming and outgoing data.
 
-<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158552150-e005b1de-c744-4c95-8261-7f05d82e4952.png">
+![image](https://user-images.githubusercontent.com/20899121/158552150-e005b1de-c744-4c95-8261-7f05d82e4952.png)
 
 ## 3.7 Device Anomaly Detection Tool
 At the application site, one-click detection of CPU load, memory usage, network, peripherals, Apps and other system status information can help guests quickly locate problems, and at the same time, you can export the detection logs and send them to professionals for analysis.
 
 From the following figure, you can quickly understand the system detection results, and the right side shows a red color to indicate that there is a problem with the detection:
 
-<img width="457" alt="image" src="https://user-images.githubusercontent.com/20899121/158552214-bb4ecc09-e593-4261-8b75-f60f73f32f49.png">
+![image](https://user-images.githubusercontent.com/20899121/158552214-bb4ecc09-e593-4261-8b75-f60f73f32f49.png)
 
 For the system option, click to view system details such as current CPU load, memory usage, and some system system information such as system version.
 
-<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552245-672d3fed-18ca-49ca-b9dd-a05469f05166.png">
+![image](https://user-images.githubusercontent.com/20899121/158552245-672d3fed-18ca-49ca-b9dd-a05469f05166.png)
 
 Regarding network information, the basic situation of the network can be displayed, including IP address, MAC address, connection status and so on.
 
-<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158552296-9e352f52-dc7f-4543-b2fb-7811005305c2.png">
+![image](https://user-images.githubusercontent.com/20899121/158552296-9e352f52-dc7f-4543-b2fb-7811005305c2.png)
 
 Regarding the detection of peripherals peripherals, it is possible to detect the relevant connection of USB peripherals.
 
-<img width="457" alt="image" src="https://user-images.githubusercontent.com/20899121/158552377-51ee71e1-de52-4f03-a230-afed8a9df3b6.png">
+![image](https://user-images.githubusercontent.com/20899121/158552377-51ee71e1-de52-4f03-a230-afed8a9df3b6.png)
 
 On the App page, you can detect the current operation of each APP, CPU and memory occupancy and other information.
 
-<img width="457" alt="image" src="https://user-images.githubusercontent.com/20899121/158552377-51ee71e1-de52-4f03-a230-afed8a9df3b6.png">
+![image](https://user-images.githubusercontent.com/20899121/158552377-51ee71e1-de52-4f03-a230-afed8a9df3b6.png)
 
 The anomaly detection tool also provides the setting of detection rules, and after setting the detection rules, if there is an abnormality, there will be a warning message:
 
 The detection rules for CPU, memory, network, etc. are set as follows:
-<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552442-123016e8-eee6-4f2d-a4ff-06731ebc26f0.png">
+![image](https://user-images.githubusercontent.com/20899121/158552442-123016e8-eee6-4f2d-a4ff-06731ebc26f0.png)
 
 Peripherals, App application detection rules set as shown below, you can set the USB peripherals and App applications that need to be monitored, when the peripherals are disconnected or the APP is stopped, an alarm message will occur.
 
-<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552510-6b2fd24c-5bce-4a77-b275-09aab1fe3a7f.png">
+![image](https://user-images.githubusercontent.com/20899121/158552510-6b2fd24c-5bce-4a77-b275-09aab1fe3a7f.png)
 
 The follow-up will continue to improve, upload abnormal events and logs to FTP, or send emails to the administrator mailbox, etc.
 
@@ -370,7 +368,7 @@ Industrial Android systems and mobile phones and other consumer electronics prod
 ## 4.1 Android Remote Device Management System AppHub
 Advantech offers WISE-IoTSuite/AppHub (hereinafter referred to as AppHub) remote device and system management solutions, supporting remote management of Windows, Linux and Android systems. id. just android.
 
-<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158552659-e6343795-1bcd-409e-b6d9-9c1988ef6646.png">
+![image](https://user-images.githubusercontent.com/20899121/158745177-0f6254d4-efda-4471-ad5b-a5c686491cfe.png)
 
 For Android devices, AppHub can help customers remotely manage Android devices, improve O&M efficiency, improve productivity, and allow you to remotely manage and configure Android devices in one stop. For details, please refer to the WISE-IoTSuite/AppHub documentation, which mainly has the following functions:
 
@@ -428,7 +426,7 @@ For Android devices, AppHub can help customers remotely manage Android devices, 
 
 AppHub management software, based on browser access, through the browser, you can achieve remote management of Android devices, its main interface is as follows:
 
-<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158569541-13150f19-9c59-4d06-9236-7bb2d57f33e7.png">
+<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158569541-13150f19-9c59-4d06-9236-7bb2d57f33e7.png)
 
 AppHub solutions can be purchased and activated online:
 WISE-PaaS Industrial Cloud Deployment: WISE-PaaS public cloud official website
@@ -442,7 +440,7 @@ Advantech offers THE WISE-IoTSuite/AppHub Repo (appHub Repo) proprietary applica
 
 AppHub Repo can be used as an Android software app store, administrators can upload apps through the background management interface, OS update packages, etc. to the software app store. The Store can store and version the software. The upload operation is simply described as follows:
 
-<img width="454" alt="image" src="https://user-images.githubusercontent.com/20899121/158569754-e2060691-5927-406c-b836-6613c040c0dc.png">
+<img width="454" alt="image" src="https://user-images.githubusercontent.com/20899121/158569754-e2060691-5927-406c-b836-6613c040c0dc.png)
 
 In this management background, you can realize the upload, download, and display of Android applications. For detailed usage, please refer to the AppHub User Manual.
 
@@ -470,14 +468,16 @@ Advantech's industrial Android solutions have been widely used in various indust
 
 ## 5.1 Remote management of bedside tablets in hospital wards
 
-<img width="445" alt="image" src="https://user-images.githubusercontent.com/20899121/158569920-33401083-746f-423a-86b1-691e4a2ec052.png">
+![image](https://user-images.githubusercontent.com/20899121/158745852-80494a2d-f2a2-4f50-b0f3-82141665ea62.png)
 
-<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158569932-d7b57ebf-4645-4c55-bad8-370e9f3d79b4.png">
+
+![image](https://user-images.githubusercontent.com/20899121/158745426-6f97080a-0512-4234-8d3a-80e9da2f3b3f.png)
 
 ## 5.2 Digital advertising device management and remote push
-<img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158570015-5d835adc-e696-443e-bb03-e365170d0f10.png">
 
-<img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158570031-b23b2815-c59b-440e-8a2f-f60d04794366.png">
+![image](https://user-images.githubusercontent.com/20899121/158745886-20103376-d694-4add-b846-4f62b0feef8b.png)
+
+![image](https://user-images.githubusercontent.com/20899121/158745617-0ae0aa9e-b713-45a8-a0f0-fcfddb2020ee.png)
 
 # 6. Create a leading solution for Advantech Industrial Android
 Based on the above technical solutions, Advantech has an open and altruistic attitude, and hopes to work with partners to promote the development of Android and the application of various industries through the co-creation model, so that Advantech Industrial Android solutions will become the leading solution for Android in the industrial world. We also provide customized services, but need to be evaluated according to customer needs first.
