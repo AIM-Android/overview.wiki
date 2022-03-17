@@ -56,7 +56,7 @@ Android系统已经是当今世界使用最为广泛的操作系统，在手机�
 ## 3.1工业外设支持及开发包
 (1)Android支持工业外设
 研华Android系统支持各种常见的工业模块，对于需要二次开发的模块，提供二次开发SDK和示例程序。详细请在研华官网或联系研华销售进一步了解。
-* ![扫码枪](https://www.advantech.com.cn/products/barcode-scanner/sub_a102408c-aee6-4fbb-9c09-53e7bc9f0bc2)
+* [扫码枪](https://www.advantech.com.cn/products/barcode-scanner/sub_a102408c-aee6-4fbb-9c09-53e7bc9f0bc2)
 * iDoor模组（WIFI,蓝牙,GPS,CAN, 串口,GPIO...）
 * 打印机
 * 4G/5G
@@ -241,6 +241,7 @@ webview URL，点击下图中的WebStation Setup.
 我们的屏幕异常检测应用可以通过抓取设备画面然后进行算法比较来辨别出设备播放的视频是否还在正常继续播放。如果发现播放异常就会将异常信息报告到AppHub Server或者AppHub手机应用，这样工作人员就很容易第一时间获取到设备动画播放异常的事件，然后就可以通过AppHub Server在远程查看问题原因，远程就可以将问题解决掉。
 该屏幕异常检测方案开放整合接口，也可以跟客户的解决方案进行整合。在客户方案中实现屏幕异常检测功能。
 关于AppHub远程设备管理，请参考第四章节。
+
 ## 3.6串口测试工具
 在工业设备中经常离不开串口，我们见到的工业产品也都会包含串口接口。在Windows/Linux系统下会有很多非常好用的串口工具方便我们去使用设备的串口。但是在Android系统中我们很少遇到这样的App，所以对Android设备的串口使用起来会很不方便。针对这个问题我们开发了一款可以在Android系统下运行的串口工具，来方便客户对Android设备的串口应用和测试。
 工具分为两种工作模式，一种是通用的串口通信模式，一种的Loopback自测模式，这个在App的UI中进行选择。下面是App的主界面：
@@ -254,6 +255,7 @@ webview URL，点击下图中的WebStation Setup.
 ## 3.7设备异常检测工具
 可在应用现场，一键检测CPU负载,内存使用情况，网络，外设，Apps等系统状态信息，帮助客人快速定位问题，同时可以导出检测日志，发送给专业人员进行分析。
 从下图，可以快速了解系统检测结果，右侧显示红色，表示该检测项出现问题：
+
 <img width="457" alt="image" src="https://user-images.githubusercontent.com/20899121/158552214-bb4ecc09-e593-4261-8b75-f60f73f32f49.png">
 
 对于system选项，点击可以查看系统的详细信息，比如当前CPU负载，内存使用情况，以及系统版本等一些系统系统信息。
@@ -275,6 +277,7 @@ CPU,内存，网络等检测规则设定如下图：
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552442-123016e8-eee6-4f2d-a4ff-06731ebc26f0.png">
 
 外设，App应用检测规则设定如下图，可以设定需要监控的USB外设和App应用，当外设断开或APP停止时，会发生报警信息。
+
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158552510-6b2fd24c-5bce-4a77-b275-09aab1fe3a7f.png">
 
 后续会持续完善，将异常事件和log上传FTP，或者发送邮件到管理员邮箱等。
