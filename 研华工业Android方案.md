@@ -30,6 +30,7 @@ Android系统已经是当今世界使用最为广泛的操作系统，在手机�
 * 提供私有Android应用商店
 * 开放的数据上云和云边协同方案
 ## 2.3 系统架构
+
 <img width="455" alt="image" src="https://user-images.githubusercontent.com/20899121/158542022-32c44a29-686b-4e57-8418-46ed40e4d282.png">
 
 ##2.4支持硬件产品
@@ -51,6 +52,7 @@ Android系统已经是当今世界使用最为广泛的操作系统，在手机�
 * 需要远程推送文件的场景
 * 需要做远程设备监控管理的场景
 * 需要基于Android系统进行数据上云的场景
+
 <img width="452" alt="image" src="https://user-images.githubusercontent.com/20899121/158544823-a77f9efd-24ff-41d4-9484-33627c95d46a.png">
 
 # 3.研华工业Android设备端加值方案
@@ -73,11 +75,11 @@ MRM开发参考代码：https://github.com/AIM-Android/MrmSdk
 MRM开发包需要配套的硬件支持，如果有相关需求，可以联系当地销售，了解详细情况。
 
 (3)研华扫码枪SDK开发包
-支持Newland EM 2096 and Honeywell n3680
-支持基于SDK开发（广播消息）
-支持键盘输入模式
-提供ScannerWedge应用对扫码枪进行配置
-提供基于SDK的开发包和参考源码：
+* 支持Newland EM 2096 and Honeywell n3680
+* 支持基于SDK开发（广播消息）
+* 支持键盘输入模式
+* 提供ScannerWedge应用对扫码枪进行配置
+* 提供基于SDK的开发包和参考源码：
 详细说明和参考代码：https://github.com/AIM-Android/ScannerWedgeSample
 
 (4)串口SDK
@@ -93,6 +95,7 @@ https://github.com/cepr/android-serialport-api
 其实，Google官方也有意识到了这个企业需求，面向企业Android应用场景，推出了企业安全相关的AER认证和企业移动管理EMM方案，研华SecurePolicySetting方案，正式基于google安全方式的一个实现，无需任何花费巨大的人力，物理，财力去通过Google的GMS，AER相关认证，另外，在中国大陆等一些无法使用Google服务的地域，将无法使用Google相关方案，研华SecurePolicySetting，它不仅可以对Android设备进行通用设定、系统设定，最关键的是它可以进行设备企业管理级别的安全设定，这些安全设定是标准的settings app所无法完成的。SecurePolicySetting应用可以通过特殊方式获得Device Owner权限从而成为DPC应用，之后它可以对Android设备进行高级别的设定，从而限制设备使用者对设备操纵的范围，提升设备安全，例如：SecurePolicySetting可以禁止设备的蓝牙、GPS、相机能力；可以限制USB传输的能力；可以将设备锁定到目标WIFI；可以对锁屏密码、屏幕休眠时长、时间与时区、锁屏通知进行限制......等等这些能力可以结合具体的应用场景组合延展出个性化的企业设备管理方案。
 一台Android设备上，研华SecurePolicySetting添加的设定是无法由设备持有者或者其它软件进行更改的，只有管理员可以在后台借助其它软件进行更改，这一特性保证了SecurePolicySetting设定项的安全性，不会被设备持有者更改，不会受到其它应用的篡改，也不会因reboot而失效，让设备完全由企业管理员进行管理，这也是“安全性”的体现之处。
 此外，SecurePolicySetting还可以结合研华AppHub远程设备管理软件，打造出Google 提出的EMM企业级管理软件，非常适合于对企业设备安全要求较高的场景。
+
 ### 3.2.1设定内容
 研华企业安全设定可以设定很多安全选项，并还在持续增加和完善中，目前已支持如下安全设定项：
 1)蓝牙
@@ -126,7 +129,9 @@ https://github.com/cepr/android-serialport-api
 
 ### 3.2.2一站式配置管理工具
 研华SecurePolicySetting是一个无UI界面的后台服务程序，它需要搭配其它的配置工具软件完成设备的设定工作。目前，我们已经提供了两种方案来与SecurePolicySetting交互完成相关设定动作，如下图：
+
 <img width="446" alt="image" src="https://user-images.githubusercontent.com/20899121/158547301-3dba85ec-5f6c-418f-a01c-c17a910807aa.png">
+
 图：设备安全管理方案
 从上图，可以看到，有两种方式，可以来对Android设备进行企业级安全设定，客户可以根据需求选择适合的方案：
 一种是结合AppHub远程设备管理方案，从远端对Android设备进行安全设定
@@ -144,7 +149,9 @@ AppHub也支持将配置导出为.yaml文件，用户可共享文件实现一套
 <img width="442" alt="image" src="https://user-images.githubusercontent.com/20899121/158547556-4ca41d9e-9977-4549-9e23-1384f8c62dfa.png">
 
 * 安全相关设定
+
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158547642-db49d4ff-3ebd-427f-aeec-f1c814a7e910.png">
+
 通过网页端的设定，就可以将这些配置推送到设备，在设备端起效，设备端的用户则无法改变这些设定和安全策略。
 
 2)基于手机APP的现场设定方案
@@ -154,6 +161,7 @@ AppHub也支持将配置导出为.yaml文件，用户可共享文件实现一套
 <img width="229" alt="image" src="https://user-images.githubusercontent.com/20899121/158547763-f15586d7-7e00-4329-8dce-2acf501e7bb2.png">
 
 * 系统配置：
+
 <img width="221" alt="image" src="https://user-images.githubusercontent.com/20899121/158547813-fc713f1c-3144-4002-aeb5-ea0b6ce5fe31.png">
 
 * 安全设定：
