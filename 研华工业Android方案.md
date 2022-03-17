@@ -90,7 +90,7 @@ MRM开发包需要配套的硬件支持，如果有相关需求，可以联系�
 Android上串口的SDK是标准的，可以参考 GitHub上的一些例子来开发串口应用程序。
 下面是github上面的android串口开发参考代码
 
-https://github.com/kongqw/AndroidSerialPort
+https://github.com/kongqw/AndroidSerialPort<br>
 https://github.com/cepr/android-serialport-api
 
 # 3.2企业级安全配置管理
