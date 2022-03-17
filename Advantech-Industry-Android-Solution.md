@@ -70,12 +70,12 @@ Advantech Industrial Android solutions can meet the following usage scenarios an
 Advantech Android supports a variety of common industrial modules, and for modules that require secondary development, it provides secondary development SDKs and sample programs. For details, please contact Advantech Sales for further information.
 
 * [Barcode reader](https://www.advantech.com.cn/products/barcode-scanner/sub_a102408c-aee6-4fbb-9c09-53e7bc9f0bc2)
-* [iDoor module (WIFI, Bluetooth, GPS, CAN, serial port, GPIO...)](https://www.advantech.com.cn/products/advantech-idoor-module/sub_efdb96af-a8f7-4cde-9592-dbf5c9794d16)
-* [Printer](https://www.advantech.com.cn/products/thermal-printer/sub_d5b17c00-57dc-4201-856d-f9115a6efc2a)
-* [4G/5G](https://www.advantech.com.cn/products/aiw-300-series-(lte-4g-5g)/sub_0201e448-2599-465f-bb70-88d04b84917c)
-* [WIFI/BT](https://www.advantech.com.cn/products/aiw-100-series-(wi-fi-4-5-6-6e)/sub_1-2r51yz)
-* [RFID](https://www.advantech.com.cn/search/?q=RFID&st=product&sst=Products)
-* [Vehicle Docking Station(CAN, 串口，GPIO,GPS...)](https://www.advantech.com.cn/search/?q=Vehicle%2BDocking&st=product&sst=Products)
+* [iDoor module (WIFI, Bluetooth, GPS, CAN, serial port, GPIO...)](https://www.advantech.com/products/advantech-idoor-module/sub_efdb96af-a8f7-4cde-9592-dbf5c9794d16)
+* [Printer](https://www.advantech.com/products/thermal-printer/sub_d5b17c00-57dc-4201-856d-f9115a6efc2a)
+* [4G/5G](https://www.advantech.com/products/aiw-300-series-(lte-4g-5g)/sub_0201e448-2599-465f-bb70-88d04b84917c)
+* [WIFI/BT](https://www.advantech.com/products/aiw-100-series-(wi-fi-4-5-6-6e)/sub_1-2r51yz)
+* [RFID](https://www.advantech.com/search/?q=RFID&st=product&sst=Products)
+* [Vehicle Docking Station(CAN，UART，GPIO，GPS...)](https://www.advantech.com/search/?q=Vehicle%2BDocking&st=product&sst=Products)
 
 The types of peripherals and modules that Android can support are not limited to the above, if you use Advantech products, we also provide customized support services.
 
@@ -100,7 +100,7 @@ The following is the Android serial port development reference code on GitHub
 https://github.com/kongqw/AndroidSerialPort<br>
 https://github.com/cepr/android-serialport-api
 
-## 3.2 Enterprise-level security configuration management
+## 3.2 Enterprise security configuration management
 Do you care deeply about data security for enterprise devices? Do you want to limit certain capabilities of your device? Do you want all devices to have the same settings? Do you want device consumers to always use devices within the limits of the company's capabilities? For industrial Android devices, I think security is definitely the top priority, is the first consideration of everyone, for example, you may need to completely disable the ADB debugging function, you may need to disable the USB function in normal use, only when needed to open, or you do not allow device users to install APP applications to industrial equipment at will. Or uninstall existing applications at will, you do not want the user of the device to connect the device to the insecure WIFI, but can only connect to the fixed set of WIFI, or the complexity of the system password setting has a certain mandatory requirement, can not set a simple password, etc., I think, should be a lot of industrial Android Customers have such a need, hope to achieve these security-related settings, and only the administrator can set, after setting, the general device user can not change these settings, even if he can fully operate the device, can open the system settings page, can not change these security settings.
 
 If the above security scenarios are your needs, then Advantech SecurePolicySetting Enterprise Security Configuration Management Solution, its rich setting functions will meet your various setting requirements for Android system security.
@@ -110,7 +110,7 @@ On an Android device, the settings added by Advantech SecurePolicySetting cannot
 
 In addition, SecurePolicySetting can also combine the Advantech AppHub remote device management software to create the EMM enterprise-level management software proposed by Google, which is very suitable for scenarios with high requirements for enterprise device security.
 
-### 3.2.1 Setting Content
+### 3.2.1 Setting Items
 Advantech enterprise security settings can set many security options, and continue to increase and improve, and currently support the following security settings:
 
 1) Bluetooth
