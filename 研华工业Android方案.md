@@ -66,12 +66,16 @@ Android系统已经是当今世界使用最为广泛的操作系统，在手机�
 * [WIFI/BT](https://www.advantech.com.cn/products/aiw-100-series-(wi-fi-4-5-6-6e)/sub_1-2r51yz)
 * [RFID](https://www.advantech.com.cn/search/?q=RFID&st=product&sst=Products)
 * [Vehicle Docking Station(CAN, 串口，GPIO,GPS...)](https://www.advantech.com.cn/search/?q=Vehicle%2BDocking&st=product&sst=Products)
+
 Android可以支持的外设种类和模块不限于上面所列，如果你采用研华产品，我们也提供客制化支持服务。
 
 (2)研华MRM (Mobile Resource Management) SDK开发包
 MRM开发包提供了各种API，包括电源管理，DIO，CAN，显示等等，请参考下列网址，获取MRM相关详细说明和参考代码：
+
 MRM开发文档：https://github.com/AIM-Android/MrmSdk/wiki
+
 MRM开发参考代码：https://github.com/AIM-Android/MrmSdk
+
 MRM开发包需要配套的硬件支持，如果有相关需求，可以联系当地销售，了解详细情况。
 
 (3)研华扫码枪SDK开发包
