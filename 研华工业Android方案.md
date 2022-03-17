@@ -1,5 +1,6 @@
 # 1.工业Android现状
 Android系统已经是当今世界使用最为广泛的操作系统，在手机平板等一些消费类电子产品中，以占有统治地位，由于其强大的生态，友好的UI界面，便利的操控性，对5G,WIFI等模块的广泛支持，以及开源免费，近年来，工业产业对Android系统的需求也日益增多，Android系统已越来越广泛的应用在工业相关的产品上，其重要性日渐凸显。特别是在零售，工业HMI，智慧医疗，物流等产业，工业Android需求已经呈爆发式增长。
+
 <img width="453" alt="image" src="https://user-images.githubusercontent.com/20899121/158570412-7f298d44-b43a-4ac3-bfaf-563fe67db4cd.png">
 
 但在实际使用中，因为工业产业应用场景和手机等终端设备的使用场景大不一样，我们的客户在工业中使用Android都遇到了一些原生Android无法满足的功能，需要要对Android系统进行改造，客制，才能较好的使用到工业现场。但是，对于上层开发人员，一般都是比较熟悉上层应用开发和行业的业务逻辑，而对Android底层和框架层的开发知之甚少，很难去按照工业需要改造系统，这也成为Android系统在工业应用必需要解决的痛点。可以说，打造一个适合工业应用场景的Android系统，对于当前工业Android应用是有非常大的迫切需求的。
@@ -57,12 +58,12 @@ Android系统已经是当今世界使用最为广泛的操作系统，在手机�
 (1)Android支持工业外设
 研华Android系统支持各种常见的工业模块，对于需要二次开发的模块，提供二次开发SDK和示例程序。详细请在研华官网或联系研华销售进一步了解。
 * [扫码枪](https://www.advantech.com.cn/products/barcode-scanner/sub_a102408c-aee6-4fbb-9c09-53e7bc9f0bc2)
-* iDoor模组（WIFI,蓝牙,GPS,CAN, 串口,GPIO...）
-* 打印机
-* 4G/5G
-* WIFI
-* RFID
-* Vehicle Docking Station(CAN, 串口，GPIO,GPS...)
+* [iDoor模组（WIFI,蓝牙,GPS,CAN, 串口,GPIO...）](https://www.advantech.com.cn/products/advantech-idoor-module/sub_efdb96af-a8f7-4cde-9592-dbf5c9794d16)
+* [打印机](https://www.advantech.com.cn/products/thermal-printer/sub_d5b17c00-57dc-4201-856d-f9115a6efc2a)
+* [4G/5G](https://www.advantech.com.cn/products/aiw-300-series-(lte-4g-5g)/sub_0201e448-2599-465f-bb70-88d04b84917c)
+* [WIFI/BT](https://www.advantech.com.cn/products/aiw-100-series-(wi-fi-4-5-6-6e)/sub_1-2r51yz)
+* [RFID](https://www.advantech.com.cn/search/?q=RFID&st=product&sst=Products)
+* [Vehicle Docking Station(CAN, 串口，GPIO,GPS...)](https://www.advantech.com.cn/search/?q=Vehicle%2BDocking&st=product&sst=Products)
 Android可以支持的外设种类和模块不限于上面所列，如果你采用研华产品，我们也提供客制化支持服务。
 
 (2)研华MRM (Mobile Resource Management) SDK开发包
@@ -82,6 +83,7 @@ MRM开发包需要配套的硬件支持，如果有相关需求，可以联系�
 (4)串口SDK
 Android上串口的SDK是标准的，可以参考 GitHub上的一些例子来开发串口应用程序。
 下面是github上面的android串口开发参考代码
+
 https://github.com/kongqw/AndroidSerialPort
 https://github.com/cepr/android-serialport-api
 
@@ -134,9 +136,11 @@ AppHub是一套远程设备管理系统，有很多功能，安全设定只是�
 AppHub也支持将配置导出为.yaml文件，用户可共享文件实现一套配置在多台设备间复刻的效果，非常适合同一企业内或同一类型设备的配置需求。通过AppHub,也可以实现对Android设备的批量设置。
 下面是针对Android平台已经实现的功能，用户可以通过访问AppHub网页，在网页上对设备进行设定，相关功能设定界面如下：
 * 网络相关设定
+
 <img width="444" alt="image" src="https://user-images.githubusercontent.com/20899121/158547436-8699296f-50ff-4ae6-91ae-020f1e0c71be.png">
 
 * 系统相关设定
+
 <img width="442" alt="image" src="https://user-images.githubusercontent.com/20899121/158547556-4ca41d9e-9977-4549-9e23-1384f8c62dfa.png">
 
 * 安全相关设定
@@ -146,12 +150,14 @@ AppHub也支持将配置导出为.yaml文件，用户可共享文件实现一套
 2)基于手机APP的现场设定方案
 手机App能够设定的选项和Web设定是一样的，只是不需要搭建一个集中的服务器，只需要借助一个Android手机，安装一个App, 就可以安装的对工业Android设备进行安全设定和配置，非常方案，但无法做远程配置设备，一定要手机和设备在同一个网络内。相关配置界面如下：
 * 网络配置：
+
 <img width="229" alt="image" src="https://user-images.githubusercontent.com/20899121/158547763-f15586d7-7e00-4329-8dce-2acf501e7bb2.png">
 
 * 系统配置：
 <img width="221" alt="image" src="https://user-images.githubusercontent.com/20899121/158547813-fc713f1c-3144-4002-aeb5-ea0b6ce5fe31.png">
 
 * 安全设定：
+
 <img width="231" alt="image" src="https://user-images.githubusercontent.com/20899121/158547874-2cf13d0c-e448-4340-b2c3-3a672ac2e46c.png">
 
 图：DeviceStaging配置设备界面
@@ -217,21 +223,25 @@ webview URL，点击下图中的WebStation Setup.
 ## 3.4远程桌面
 你有没有遇到过需要远程操作Android设备的需求呢？其实一般Android手机的用户，应该是没有这样的需求，因为手机是个人的私密设备，应该是不希望有人可以远程连接到你的手机上来，但如有是工业Android设备，其实远程桌面这种需求还是比较常见的，有了远程桌面功能，就可以远程操作设备，出现问题时，也可以远程来解决问题，当Android系统本身，并没有这样的功能，而且，作为工业Android系统，远程桌面的安全性，也是必须要考虑的，如果你有这样的需求，那刚好，研华工业Android系统内置了Android Agent，Android Agent集成了这种远程桌面功能。
 你在Android Agent App主界面可以看到的Remote  Assistance选项，这正是我们的远程桌面功能，如下图：
+
 <img width="447" alt="image" src="https://user-images.githubusercontent.com/20899121/158551669-189ff197-2097-4d8a-97e2-06b8fc8437ed.png">
 
 进入该功能页面后你可以看到一个Switch开关让你去开启远程桌面功能。
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/20899121/158551711-0858a69e-0079-43f2-8e58-7dbdab0f6a21.png">
 
 当你打开Switch后会看到一个Address和Password的信息。Address是远程客户端连接你的设备时需要访问的地址，Password是一个随机密码，当你通过客户端访问这个设备时需要你提供该密码，这样也保证了设备的安全性。
+
 <img width="455" alt="image" src="https://user-images.githubusercontent.com/20899121/158551783-c8e0a7b5-0b7a-4b76-a5d7-b1d148647dbd.png">
 
 通过上面在设备端打开远程协助功能后，你就可以通过在任意的远程设备上，通过VNC 客户端来访问该设备了（我们的远程桌面功能是基于标准VNC协议的），当然，VNC 客户端程序需要和设备在同一个网络内。VNC 客户端程序有很多种，我们推荐使用的VNC Viewer。如下先在VNC Viewer的页面输入设备端提供的地址。
 <img width="438" alt="image" src="https://user-images.githubusercontent.com/20899121/158551819-23f654d8-2107-4cd4-a4c7-8e7934eb3cdc.png">
 
 点击回车，你就可以看到下面画面，请在输入框中输入设备端提示的密码信息。
+
 <img width="366" alt="image" src="https://user-images.githubusercontent.com/20899121/158551865-ac0108bb-adf8-4b6b-b5b2-b1490fbe939d.png">
 
 最后点击OK按键，你就可以看到远程设备的画面并可以对它进行操作了。
+
 <img width="454" alt="image" src="https://user-images.githubusercontent.com/20899121/158551923-8371b513-ccc4-43a4-884e-e4b7a301eb3b.png">
 
 如果你需要跨网络的VNC远程桌面，推荐使用我们的AppHub远程设备管理方案，在该方案中，提供了基于web的远程桌面方案，在远程设备上，只要通过浏览器，就可以远程访问Android系统，详细请参考第四章介绍。
