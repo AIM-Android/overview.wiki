@@ -158,24 +158,22 @@ Disabling cameras, screenshots, and password padding can protect device data sec
 More safety settings are being added.
 
 ### 3.2.2 One-stop configuration management tool
-Advantech SecurePolicySetting is a background service program without a UI interface, which needs to be combined with other configuration tool software to complete the device setting work. At present, we have provided two solutions to interact with SecurePolicySetting to complete the relevant setting actions, as shown in the following figure:
+Advantech SecurePolicySetting is a background service program without a UI, so need other configuration tool to comunicate with SecurePolicySetting App to complete the device setting. At present, we have provided two tool to interact with SecurePolicySetting App to complete the relevant setting actions, as shown in the following figure:
 
 ![image](https://user-images.githubusercontent.com/20899121/158951487-bd40efe6-6daf-478c-81aa-07964135ceb3.png)
 
-Figure: Device security management scenario
+From the above figure, you can see that there are two ways to set up enterprise-level security for Android devices, and customers can choose the right way according to their needs:
 
-From the above figure, you can see that there are two ways to set up enterprise-level security for Android devices, and customers can choose the right solution according to their needs:
+* One is the AppHub remote device management solution to set the security settings remotely.
+* One is to directly set the security settings on the hand by scanning the code with the Devicestaging mobile App
+Now I will introduce these two way:
 
-One is to combine the AppHub remote device management solution to set the security of android devices from the remote end
+**1> Remote provisioning with AppHub**
+AppHub is a remote device management solution, there are many functions, security settings is only one of its functions, detailed information can view the content of chapter 4, AppHub needs to deploy an AppHub server, the server can manage a lot of Android devices, administrators access AppHub through the browser, then can manage Android devices from server, for the security setting function, is the same,  on the security settings web page,administrators can do settings and remotely push the security settings to the remote Android device, of course, there is a premise here, that is, Android devices need to install agent client software , and the AppHub server to establish a network connection with Android device, so as to complete the remote setting.
 
-l One is to directly set the security settings of the device on the hand by scanning the code through the mobile APP
-1) Remote provisioning scheme based on AppHub
+AppHub also supports can export the security configurations to .yaml files, administrators can also do batch setting for multi devices.
 
-AppHub is a remote device management system, there are many functions, security settings is only one of its functions, detailed information can view the content of chapter 4, AppHub needs to deploy an AppHub server, the server can centrally manage a lot of Android devices, administrators access AppHub through the browser /b23>Server, you can realize the management of Android devices, for the security setting function, is the same, the management of the web through the web, on the web page security settings, and then remotely push the security settings to the Android device, of course, there is a premise here, that is, android devices need to install agent client software , and the AppHub server to establish a network connection, so as to achieve the purpose of remotely configuring the device.
-
-AppHub also supports exporting configurations to .yaml files, where users can share files to replicate a set of configurations across multiple devices, which is ideal for configuration needs within the same enterprise or the same type of device. Through AppHub, batch settings for Android devices can also be achieved.
-
-The following are the functions that have been implemented for the Android platform, users can visit the AppHub webpage, set the device on the webpage, and the relevant function setting interface is as follows:
+The following are the functions that have been implemented in AppHub for the Android platform, users can visit the AppHub webpage, set the device on the webpage, and the relevant function setting interface is as follows:
 
 * Network-related settings
 
@@ -185,31 +183,29 @@ The following are the functions that have been implemented for the Android platf
 
 ![image](https://user-images.githubusercontent.com/20899121/158547556-4ca41d9e-9977-4549-9e23-1384f8c62dfa.png)
 
-* Safety-related settings
+* Security-related settings
 
 ![image](https://user-images.githubusercontent.com/20899121/158547642-db49d4ff-3ebd-427f-aeec-f1c814a7e910.png)
 
 Through the settings on the web side, these configurations can be pushed to the device, and the device side can be effective, and the user on the device side cannot change these settings and security policies.
 
-2) On-site setting scheme based on mobile APP
+**2> On-site setting with Devicestaging mobile App**
 
-Mobile app can set the options and web settings are the same, but do not need to build a centralized server, only need to use an Android phone, install an App, you can install the industrial Android device security settings and configuration, very program, but can not do remote configuration of the device, Be sure that your phone and device are on the same network. The relevant configuration interface is as follows:
+Devicestaging Mobile App can set the options same as web settings, but do not need to build a centralized server, only need to use an Android phone, just install an Devicestaging App, be sure that your phone and android device are on the same network. The relevant configuration items is as follows:
 
-* Network configuration:
+* Network-related settings
 
 ![image](https://user-images.githubusercontent.com/20899121/158547763-f15586d7-7e00-4329-8dce-2acf501e7bb2.png)
 
-* System configuration:
+* System-related settings
 
 ![image](https://user-images.githubusercontent.com/20899121/158547813-fc713f1c-3144-4002-aeb5-ea0b6ce5fe31.png)
 
-* Security settings:
+* Security-related settings
 
 ![image](https://user-images.githubusercontent.com/20899121/158547874-2cf13d0c-e448-4340-b2c3-3a672ac2e46c.png)
 
-Figure: DeviceStaging configures the device interface
-
-After the configuration settings on the mobile phone side, these configurations can be quickly transmitted to the Android device side by scanning the code and taking effect on the device side. Similarly, the user on the device side cannot change these settings. At the same time, the mobile application can also save these configurations, and when needed, you can call up the configuration file and directly configure it to the device that needs to be required.
+After complete the settings on Devicestaging App, these settings can be quickly transmitted to the Android device side by scanning the QR code in Android device and then taking effect on the device side immediately. Similarly, the user on the device side cannot change these settings. At the same time, the Devicestaging application can also save these setting, and when needed, they can call up the configuration file and directly configure it to the other devices that needs security setting.
 
 ### 3.2.3 Open secondary development interface
 If customers feel that neither of the above configuration tools is very satisfactory, or want to integrate configuration functions into their own solutions, they can also choose to develop proprietary configuration tool software. SecurePolicySetting provides an SDK development package, using which customers can develop configuration tools that meet their own needs, and can also manipulate SecurePolicySetting to achieve device security configuration purposes.
@@ -222,7 +218,7 @@ The so-called file-based configuration means that customers can first analyze th
 In the EMM solution, we can customize the system for customers, and pre-install SecurePolicySetting, preset configuration files, and enforce the relevant settings after the first boot of the device, so that all devices can be guaranteed to have the same configuration during the use stage, avoiding equipment users from operating on the device that the enterprise does not allow, which is more secure for enterprise management equipment. At present, SecurePolicySetting has supported more than 30 settings, and more settings are being unlocked, and customers interested in enterprise device management in the future can use the SecurePolicySetting EMM solution to achieve more functions.
 
 ## 3.3 Kiosk setting management
-Kiosk management tool can set any application to boot full-screen automatic full-screen launch, Android system status bar and navigation bar will also be automatically hidden, if the device works in this mode, we are called Kiosk mode.
+Kiosk management tool can set any application to start automaticly in full-screen when boot, Android system status bar and navigation bar will also be automatically hidden, if the device works in this mode, we are called Kiosk mode.
 
 In daily life, we can also see a lot of equipment working in Kiosk mode, such as: self-service machines, digital advertising machines, navigation equipment, ATMs, POS cash registers and so on. There are also some scenes that we usually do not see, if the factory production line, industrial automation site equipment, a version will also work in Kiosk mode, that is, boot to run business programs, rather than boot to the system desktop.
 
