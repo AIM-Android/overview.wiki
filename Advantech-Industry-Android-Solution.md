@@ -1,20 +1,22 @@
 # 1. Overview of Industrial Android
-The Android OS is already the most widely used operating system in the world today, in some consumer electronic products such as mobile phones and tablets, to dominate, due to its strong ecology, friendly UI interface, convenient control, extensive support for 5G, WIFI and other modules, as well as open source and free, in recent years, the industrial industry to Android The demand for the system is also increasing, and the Android system has been more and more widely used in industry-related products, and its importance has become increasingly prominent. Especially in retail, industrial HMI, smart healthcare, logistics and other industries, the demand for industrial Android has exploded.
+The Android OS is already the most widely used operating system in the world today, in some consumer electronic products such as mobile phones and tablets, Android has become the most popular and widely used operating system due to its strong ecology, friendly UI, convenient control, extensive support for 5G, WIFI and other modules, as well as open source and free.In recent years, the industrial demand for Android system has also increased rapidly, and the Android system has been more and more widely used in industry-related products and domain, and its importance has become increasingly prominent, Especially in retail, industrial HMI, smart healthcare, logistics, the demand for industrial Android has exploded.
 
 ![image](https://user-images.githubusercontent.com/20899121/158743787-2b9675c3-7c4f-4c1f-9b0e-52ef814d2051.png)
 
-But in actual use, because the industrial industry application scenarios and mobile phones and other terminal equipment use scenarios are very different, our customers in the industry to use Android have encountered some native Android can not meet the function, the need to modify the Android system, customized, in order to better use the industrial site. However, for upper-level developers, they are generally more familiar with the business logic of upper-level application development and industry, and they know very little about the development of the underlying and framework layers of Android, and it is difficult to transform the system according to industrial needs, which has also become a pain point that the Android system must solve in industrial applications. It can be said that to create an Android system suitable for industrial application scenarios, there is a very large urgent need for the current industrial Android application.
+However, in actual use, because the industrial application scenarios are very different from those of mobile phones and other terminal devices, our customers use Android in the industry and encounter some functions that the native Android cannot meet. We need to transform and customize the Android system in order to better use it on the industrial site. For the app developers, they are generally familiar with the application development and the business logic of the industry, but know little about the development of Android framework and kernel. It is difficult to customize the system according to industrial needs, which has also become a pain point that Android system must solve in industrial domain. It can be said that creating an Android system suitable for industrial use scenario is a key to promote the wide use of Android system in the industrial field
 
-Let's first go back to the industrial application scenarios, compared to the mobile phone and other terminal consumer electronics Android products, what are the differences:
+Let's first go back to the industrial use scenarios, compared to the mobile phone and other terminal consumer electronics Android products, what are the differences inindustrial use scenarios :
 
-* The scene is unattended
-* Device deployment is decentralized
-* Enterprise-level security guarantee
-* Kiosk support
-* Industrial peripheral support
-* Industrial communication protocol support
-* Stability and reliability
-* x86 , ARM multi-platform support
+* The site is unattended
+* Device is decentralized
+* Need Enterprise-level security
+* Need kiosk mode 
+* Need industrial peripheral support
+* Need industrial communication protocol support
+* More stability and reliability
+* X86,ARM multi-platform support
+* Real-time monitor
+* ......
 Based on some of the above industrial scenarios, it extends the corresponding industrial needs, such as remote device management, Kiosk mode, industrial protocol support, security solutions, etc., based on these market needs, many industrial control manufacturers or industry software integrators, such as: Zebra, Elo, Honeywell, etc., have provided or are continuing to improve industrial Android System Solutions, hoping to become a leader in industrial Android solutions, to gain a larger market share, and there are also some pure software companies that can provide industrial Android solutions, such as Airwatch, SOTI, APPtec360, etc., I believe that we have also seen the importance and growth of this market.
 
 For Advantech, we have recognized the importance of the Android system in industrial applications in 2020, or even earlier, because Advantech has many embedded products suitable for retail, in-vehicle, industrial HMI and other scenarios, in recent years, Advantech has also vigorously launched ARM products, in these industry scenarios, many customers have been introduced roid system, the demand for Android has become an explosive trend, we have received demand, in the past two years significantly rapid growth, so in the industrial Android solutions, Advantech must be able to provide a highly stable and reliable one-stop industrial Android solutions, which provide including industrial peripheral module SDK Development packages, Android device management solutions, Android APP distribution and deployment, Android device cloud edge collaboration and other overall solutions and development kits that are closely related to industrial needs, and according to the development trend and market feedback, continuous improvement and improvement, in order to continue to increase the competitiveness of Android products in the market.
