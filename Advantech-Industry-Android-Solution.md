@@ -9,33 +9,33 @@ Let's first go back to the industrial use scenarios, compared to the mobile phon
 
 * The site is unattended
 * Device is decentralized
-* Need Enterprise-level security
-* Need kiosk mode 
-* Need industrial peripheral support
-* Need industrial communication protocol support
+* Enterprise-level security
+* kiosk mode 
+* industrial peripheral
+* industrial communication protocol
 * More stability and reliability
-* X86,ARM multi-platform support
+* Multi-platform(X86,ARM)
 * Real-time monitor
 * ......<br>
 
-Based on some of the above industrial scenarios, it extends the corresponding industrial needs, such as remote device management, Kiosk mode, industrial protocol support, security solutions, etc., based on these market needs, many industrial control manufacturers or industry software integrators, such as: Zebra, Elo, Honeywell, etc., have provided or are continuing to improve industrial Android System Solutions, hoping to become a leader in industrial Android solutions, to gain a larger market share, and there are also some pure software companies that can provide industrial Android solutions, such as Airwatch, SOTI, APPtec360, etc., I believe that we have also seen the importance and growth of this market.
+Based on the above industrial scenarios, the corresponding industrial needs are extended, such as remote device management, kiosk mode management, industrial protocol support, security solutions, etc. based on these industrial needs, many industrial solution manufacturers such as zebra, ELO, Honeywell, etc., have provided or are continuously improving industrial Android system solutions, hoping to become a leading manufacturer of industrial Android solutions in order to gain a larger market share, and there are also some pure software companies that can provide industrial Android solutions, such as Airwatch, SOTI, apptec360, etc. I believe they have also seen the importance and growth of this market.
 
-For Advantech, we have recognized the importance of the Android system in industrial applications in 2020, or even earlier, because Advantech has many embedded products suitable for retail, in-vehicle, industrial HMI and other scenarios, in recent years, Advantech has also vigorously launched ARM products, in these industry scenarios, many customers have been introduced roid system, the demand for Android has become an explosive trend, we have received demand, in the past two years significantly rapid growth, so in the industrial Android solutions, Advantech must be able to provide a highly stable and reliable one-stop industrial Android solutions, which provide including industrial peripheral module SDK Development packages, Android device management solutions, Android APP distribution and deployment, Android device cloud edge collaboration and other overall solutions and development kits that are closely related to industrial needs, and according to the development trend and market feedback, continuous improvement and improvement, in order to continue to increase the competitiveness of Android products in the market.
+For Advantech, we have realized the importance of Android system in industrial domain in 2020 or even earlier, because Advantech has many embedded products suitable for retail, vehicle, industrial HMI and other scenarios. In recent years, Advantech has also vigorously launched Arm-based products. In these industry scenarios, many customers have imported Android system, and the demand for Android has become an explosive trend. We have received many the android request in the past two or three years, there has been significant rapid growth. Therefore, Advantech must be able to provide highly stable and reliable one-stop industrial Android solutions, including industrial peripheral module SDK development package, kiosk management solution, Android device management solution, Android App OTA solution, Android data to cloud sloution and other solutions and development kits closely related to industrial needs, and according to the development trend and market feedback, Continuously devlop and improve these solution to continuously increase the market competitiveness of Android products.
 
-Advantech hopes to build the core capabilities of Industrial Android by providing Industrial Android solutions and development services, creating a complete Android end-to-cloud solution, and combining AD&W hardware products into a fully validated completion solution to help customers quickly build their leading Industrial Android System solutions.
+Advantech hopes to build the core competence of industrial Android by providing industrial Android solutions and development services, build a complete Android end-to-cloud solution, and integrate it into a fully verified solution in combination with Advantech hardware products, so as to help customers quickly build their leading industrial domain Android system solutions.
 
 # 2. Advantech Android General Introduction
 ## 2.1 What is Advantech Industrial Android Solution
-One-stop industrial Android solution, according to the application requirements of industrial scenarios, Advantech has carried out professional optimization for standard Android systems, including stability, reliability improvement, startup speed optimization, industrial peripheral support, enterprise-level security settings and other system-level optimization. At the same time, it provides a variety of industrial requirements solutions such as Kiosk mode management, remote desktop, remote application OTA, remote device management, private application store, and rapid data cloud migration. So that customers can quickly according to the needs, focus on business logic, quickly complete the development and integration of system solutions, and achieve rapid product release and landing.
+One-stop industrial Android solution, according to the requirements of industrial scenarios, Advantech has carried out professional optimization for standard Android systems, including stability, reliability improvement, startup speed optimization, industrial peripheral support, enterprise-level security settings and other system-level optimization. At the same time, it provides a variety of industrial requirements solutions such as Kiosk mode management, remote desktop, remote application OTA, remote device management, private application store, and Android end-to-cloud solution. So that customers can quickly according to the needs, focus on business logic, quickly complete the development and integration of domain system solutions, and achieve rapid product release and landing.
 
 ## 2.2 Advantages
-* Perfect industrial peripheral module and peripheral support
+* Various industrial peripheral modules and peripherals support
 * Enterprise-level Android system security settings
 * Provide industrial application development SDK and reference sample programs
-* Various industrial applications with added value software (Kiosk management, remote desktop, anomaly detection......). 
+* Various industrial applications and tools with added value(Kiosk management, remote desktop, anomaly detection......). 
 * Provide remote device management solutions
-* Provide a private Android app store
-* Open data migration to the cloud and cloud-side collaboration solutions
+* Provide a private Android App store
+* Open restful API for Android devcie end-to-cloud solution
 
 ## 2.3 System Architecture
 ![image](https://user-images.githubusercontent.com/20899121/158743394-dacbf80f-661a-4585-a3f6-95bbbdea1301.png)
@@ -46,29 +46,28 @@ The Android software solution introduced later can theoretically support all Adv
 
 Proven Advantech products include:
 
-* AIM series industrial tablets (Android 6, Android 10).
+* AIM industrial tablets (Android 6, Android 10).
 * PPC/TPC industrial HMI products (Android 6, Android 8, Android 10).
 * ITA Rail Transit Products (Android 10).
-* UPOS Smart Retail (Android 6, Android 8, Android 10).
+* UPOS Smart Retail Products  (Android 6, Android 8, Android 10).
 * Smart medical products (Android 6, Android 8, Android 10).
-* In-car products (Android 6, Android 8, Android 10).
+* Vehicle products (Android 6, Android 8, Android 10).
 
-Advantech also supports customization of software and supporting hardware.
+Advantech also supports customization of Android software and hardware .
 
 ## 2.5 Requirements Scenarios
 Advantech Industrial Android solutions can meet the following usage scenarios and requirements:
 
-* Scenarios that need to connect various industrial peripherals
-* Scenarios where kiosk solutions need to be made
-* Scenarios where Android devices need to be set up for enterprise-level security
-* Scenarios where remote application management and update are required
-* Scenarios where you need to push files remotely
-* Scenarios where remote device monitoring and management need to be done
+* Scenarios that need to user various industrial peripherals
+* Scenarios where kiosk solutions needed
+* Scenarios where Android devices need enterprise-level security
+* Scenarios where remote OTA required
+* Scenarios where remote device monitoring and management needed
 * Scenarios where data migration to the cloud is required based on android system
 
 ![image](https://user-images.githubusercontent.com/20899121/158744138-d5cc554f-6591-4ef2-9db1-2416134de7d9.png)
 
-# 3. Android device-side value-added scheme
+# 3. Android device-side value-added tools and Apps
 ## 3.1 Industrial Peripheral Support and Development Kits
 (1) Android supports industrial peripherals
 Advantech Android supports a variety of common industrial modules, and for modules that require secondary development, it provides secondary development SDKs and sample programs. For details, please contact Advantech Sales for further information.
@@ -81,41 +80,42 @@ Advantech Android supports a variety of common industrial modules, and for modul
 * [RFID](https://www.advantech.com/search/?q=RFID&st=product&sst=Products)
 * [Vehicle Docking Station(CAN，UART，GPIO，GPS...)](https://www.advantech.com/search/?q=Vehicle%2BDocking&st=product&sst=Products)
 
-The types of peripherals and modules that Android can support are not limited to the above, if you use Advantech products, we also provide customized support services.
+The types of peripherals and modules that Android can support are not limited to the above, if you use Advantech products, we also provide customized services.
 
 (2) Advantech MRM (Mobile Resource Management) SDK development kit
-The MRM Development Kit provides a variety of APIs, including power management, DIO, CAN, display, etc., please refer to the following URL for MRM related detailed instructions and reference code:<br>
+The MRM Development Kit provides a variety of APIs, including power management, DIO, CAN,UART, display, etc., please refer to the following URL for MRM related detailed instructions and reference code:<br>
 MRM Development Documentation: https://github.com/AIM-Android/MrmSdk/wiki<br>
 MRM Development Reference Code: https://github.com/AIM-Android/MrmSdk<br>
-MrM development kits require supporting hardware, if there is a need, you can contact the local sales for details.
+MRM development kits require supporting hardware, if there is a need, you can contact the local sales for details.
 
-(3) Advantech Scan Code Gun SDK Development Kit
+(3) Advantech Barcode Reader SDK Development Kit
 * Supports Newland EM 2096 and Honeywell n3680
 * Support SDK-based development (broadcast messages).
-* Support keyboard input mode
-* Provides scannerWedge applications to configure the scanner
+* Support Seting to keyboard input mode
+* Provides scannerWedge tools to configure the Barcode reader
 * Provide SDK-based development kits and reference source code:
 
 Detailed description and reference code: https://github.com/AIM-Android/ScannerWedgeSample
 
 (4) Serial port SDK
 The SDK of serial port on Android is standard, you can refer to some examples on GitHub to develop serial port applications.
-The following is the Android serial port development reference code on GitHub
+The following are the Android serial port development reference codes on GitHub
 https://github.com/kongqw/AndroidSerialPort<br>
 https://github.com/cepr/android-serialport-api
 
-## 3.2 Enterprise security configuration management
-Do you care deeply about data security for enterprise devices? Do you want to limit certain capabilities of your device? Do you want all devices to have the same settings? Do you want device consumers to always use devices within the limits of the company's capabilities? For industrial Android devices, I think security is definitely the top priority, is the first consideration of everyone, for example, you may need to completely disable the ADB debugging function, you may need to disable the USB function in normal use, only when needed to open, or you do not allow device users to install APP applications to industrial equipment at will. Or uninstall existing applications at will, you do not want the user of the device to connect the device to the insecure WIFI, but can only connect to the fixed set of WIFI, or the complexity of the system password setting has a certain mandatory requirement, can not set a simple password, etc., I think, should be a lot of industrial Android Customers have such a need, hope to achieve these security-related settings, and only the administrator can set, after setting, the general device user can not change these settings, even if he can fully operate the device, can open the system settings page, can not change these security settings.
+## 3.2 Enterprise security management
+Do you care deeply about data security for enterprise devices? Do you want to limit certain capabilities of your device? Do you want all devices to have the same settings? Do you want device operator to always use devices within the some limits? For industrial Android devices, I think security is definitely the top priority, is the first consideration of any company, for example, you may need to completely disable the ADB debugging function, you may need to disable the USB function,or you do not allow device users to install Apps unrelated to work to industrial device. Or uninstall existing applications, you do not want the user of the device to connect the device to insecure WiFi, but can only connect to the fixed set of WiFi, or the complexity of the system password setting has a certain mandatory requirement, can not set a simple password, etc., I think, should be a lot of industrial Android customers have such a need, hope to achieve these security-related settings, and only the administrator can set, after setting, the general device user can not change these settings, even if he can fully operate the device, can open the system settings page, can not change these security settings.
 
-If the above security scenarios are your needs, then Advantech SecurePolicySetting Enterprise Security Configuration Management Solution, its rich setting functions will meet your various setting requirements for Android system security.
+If the above security scenarios are your needs, then Advantechenterprise Security Management Solution will meet your various setting requirements for Android system security.
 
-In fact, Google officially also realizes the needs of this enterprise, for the enterprise Android application scenario, launched the enterprise security related AER certification and enterprise mobile management EMM program, Advantech SecurePolicySetting program, officially based on /b25>An implementation of Google's security method does not require any huge human, physical, and financial resources to pass Google's GMS, AER-related certification, in addition, in Chinese mainland and other areas that cannot use Google services, it will not be possible to use Google-related solutions, Advantech tting, it can not only make universal settings and system settings for Android devices, but most importantly, it can make security settings at the level of enterprise management of the device, which cannot be completed by standard settings apps. tting application can be a special way to obtain the Device Owner permission to become a DPC application, after which it can set the Android device at a high level, thereby limiting the scope of the device user's manipulation of the device. Improve device security, for example: SecurePolicySetting can disable the device's Bluetooth, GPS, camera capabilities; can limit the ability of USB transmission; can lock the device to the target WIFI; ...... lock screen password, screen hibernation time, time and time zone, lock screen notification These capabilities can be combined with specific application scenario combinations to extend the display of personalized enterprise device management solutions.
-On an Android device, the settings added by Advantech SecurePolicySetting cannot be changed by the device holder or other software, only the administrator can change it in the background with the help of other software, this feature ensures the security of the SecurePolicySetting settings, and will not be changed by the device holder. It will not be tampered with by other applications, nor will it be invalidated by reboot, so that the device is completely managed by the enterprise administrator, which is also the embodiment of "security".
+In fact, Google officials are also aware of the relevant needs from enterprises. Facing the enterprise Android application scenario, they have launched the enterprise security related AER certification and enterprise mobile management EMM solution. Advantech securepolicysetting solution is an implementation based on Google security policy, and the devices based on this solution can realize the relevant security configuration without passing Google's GMS and AER certification, saving a lot of manpower, time and financial resources, In addition, Chinese mainland and other areas that can not use Google services will not be able to use Google related solutions, Enterprise security management solution can meet their security requirement. Advantech SecurePolicySetting App can not only set general settings for Android devices, but also set up system settings. The most important thing is that it can do enterprise-level security setting, which is impossible for general settings App to accomplish. The securepolicysetting App can obtain the device owner permission in a special way to become a DPC application. Then it can make high-level settings for Android devices, so as to limit the range of device manipulation by device users and improve device security. For example, securepolicysetting App can prohibit the Bluetooth, GPS and camera capabilities of devices; It can limit the ability of USB transmission; The device can be locked to the target WiFi; You can limit the screen lock password, screen sleep duration, time and time zone, and screen lock notification. These capabilities can be combined with specific application scenarios to extend enterprise device management solution.
 
-In addition, SecurePolicySetting can also combine the Advantech AppHub remote device management software to create the EMM enterprise-level management software proposed by Google, which is very suitable for scenarios with high requirements for enterprise device security.
+On an Android device, the settings done by Advantech securepolicysetting App cannot be changed by the device operator or other software or reboot. Only the administrator can change them in the background with advantech software. so that the device is completely managed by the enterprise administrator, This is also the embodiment of "security".
+
+In addition, securepolicysetting App can also be combined with Advantech AppHub remote device management software to create EMM enterprise level management solution proposed by Google, which is very suitable for scenarios with high requirements for enterprise device security.
 
 ### 3.2.1 Setting Items
-Advantech enterprise security settings can set many security options, and continue to increase and improve, and currently support the following security settings:
+Advantech enterprise security settings can set many security options, and will support more sercuity setting, and currently support the following security settings:
 
 * Bluetooth<br>
 Turn On and off Bluetooth, disable Bluetooth function.
@@ -130,11 +130,11 @@ Disable USB transfer.
 It is possible to disable the acquisition of device internal data through USB to protect the security of device data.
 
 * Positioning<br>
-Turn on targeting and disable targeting.
+Enable positioning and disable positioning.
 
 * ADB<br>
-Turn on ADB and disable ADB.
-Turning on ADB puts the device into developer mode for developers to operate, and disabling ADB prevents the device from being turned on in any way to take deep control of the device.
+Enable ADB and disable ADB.
+Opening ADB can enable the device to enter the developer mode, which is convenient for developers to operate; Disabling ADB prevents full controlling the device.
 
 * Lock screen<br>
 Minimum complexity requirements for lock screen passwords, minimum length requirements for lock screen passwords, Disable unlocking by trusted agents, Suppress notifications, And set unlock methods.
