@@ -160,7 +160,7 @@ More safety settings are being added.
 ### 3.2.2 One-stop configuration management tool
 Advantech SecurePolicySetting is a background service program without a UI interface, which needs to be combined with other configuration tool software to complete the device setting work. At present, we have provided two solutions to interact with SecurePolicySetting to complete the relevant setting actions, as shown in the following figure:
 
-![image](https://user-images.githubusercontent.com/20899121/158547301-3dba85ec-5f6c-418f-a01c-c17a910807aa.png)
+![image](https://user-images.githubusercontent.com/20899121/158951487-bd40efe6-6daf-478c-81aa-07964135ceb3.png)
 
 Figure: Device security management scenario
 
@@ -365,51 +365,51 @@ Peripherals, App application detection rules set as shown below, you can set the
 
 The follow-up will continue to improve, upload abnormal events and logs to FTP, or send emails to the administrator mailbox, etc.
 
-# 4. Android device management and cloud-side collaboration solution - AppHub
-Industrial Android systems and mobile phones and other consumer electronics products are different, in today's Internet of Things, it is usually a lot of devices and cloud solutions, functions composed of overall solutions. All remote device management, OTA, data on the cloud and other solutions, there are more needs, next, we introduce android device cloud-side collaboration related solutions AppHub, but here to explain in particular, the cloud solution is not free, is required to charge, through the Advantech Marketplace /b30>Make a purchase.
+# 4. Android device management and cloud-side solution - AppHub
+Industrial Android system is different from consumer electronics products such as mobile phones. In today's Internet of things, many terminal devices and cloud solutions usually form an overall solution. There are more and more requirement for remote device management, OTA, data to cloud and other solutions. Next, we will introduce AppHub, a relevant solution for end-to-cloud collaboration. However, it should be specially explained here that AppHub solutions is not free, but need to be charged. you can buy license from Advantech marketplace.
 
 ## 4.1 Android Remote Device Management System AppHub
-Advantech offers WISE-IoTSuite/AppHub (hereinafter referred to as AppHub) remote device and system management solutions, supporting remote management of Windows, Linux and Android systems. id. just android.
+Advantech offers WISE-IoTSuite/AppHub remote device and system management solutions, supporting remote management of Windows, Linux and Android systems. 
 
 ![image](https://user-images.githubusercontent.com/20899121/158745177-0f6254d4-efda-4471-ad5b-a5c686491cfe.png)
 
-For Android devices, AppHub can help customers remotely manage Android devices, improve O&M efficiency, improve productivity, and allow you to remotely manage and configure Android devices in one stop. For details, please refer to the WISE-IoTSuite/AppHub documentation, which mainly has the following functions:
+For Android devices, AppHub can help customers remotely manage Android devices, improve O&M efficiency, improve productivity, and allow you to remotely manage and configure Android devices in one stop. For details, please refer to the [WISE-IoTSuite/AppHub documentation](), which mainly has the following features and functions:
 
-* Cloud on zero-touch devices
-    -   Scan the code to register
-    -   Import profile and connection information
+* zero-touch connect devcie to cloud
+    -   Scan the QR code to register device
+    -   Import profile to register device
 
 * Support device grouping and batch operation
     -   Device grouping
-    -   Batch setup, control, OTA
+    -   Batch setting, control, OTA
 
 * Remote application management and OTA
-    -   The application is opened and closed remotely
-    -   Application blacklist and whitelist settings
-    -   Applications are remotely disabled and enabled
-    -   Applications are remotely installed, uninstalled, upgraded
+    -   Opened and close App remotely
+    -   Whitelist App settings
+    -   Disabled and enabled App remotely
+    -   Installed, uninstalled, upgraded App remotely
 
-* Remote Android system upgrade
+* Remote Android OS upgrade
     -   Remote upgrade of The Android system
-    -   Real-time monitoring of remote device status
+    -   Real-time monitoring of remote android device status
     -   Remote monitoring of CPU, memory, hard disk, battery, etc. status
     -   Remote monitoring of the running status of the application
     -   Remote monitoring of USB peripheral status
-    -   Remote device parameter setting
-    -   Remotely timed shutdown and restart
-    -   The Dashboard monitors the overall device status
+    -   Remote device  setting
+    -   Remote shutdown and restart device
+    -   Overview Dashboard to monitors overall device status
 
-* Abnormal alarm and positioning
-    -   Software and hardware status exception alarm
-    -   The mobile phone receives the alarm message
-    -   The alarm threshold is self-set
-    -   Anomaly auto-locate
-    -   Syslog crawling remotely
+* Alarm notification and troubshooting
+    -   Software and hardware status alarm
+    -   Real time receives the alarm message with mobile phone
+    -   The Alarm threshold is self-set
+    -   Remote diagnosis and location problems
+    -   Get syslog remotely
 
 * Kiosk mode setting
-    -   Set the app to run automatically in full screen at boot
-    -   The browser runs in Kiosk mode and visits the settings page
-    -   Exit mode password protected
+    -   Set any App to run automatically in full screen when boot
+    -   The browser runs in Kiosk mode and visits the settings page by default
+    -   Password protected when exit kiosk mode.
 
 * Enterprise-level secure remote setting
     -   Password rule settings, lock screen security settings
@@ -443,7 +443,7 @@ Advantech offers THE WISE-IoTSuite/AppHub Repo (appHub Repo) proprietary applica
 
 AppHub Repo can be used as an Android software app store, administrators can upload apps through the background management interface, OS update packages, etc. to the software app store. The Store can store and version the software. The upload operation is simply described as follows:
 
-<img width="454" alt="image" src="https://user-images.githubusercontent.com/20899121/158569754-e2060691-5927-406c-b836-6613c040c0dc.png)
+![image](https://user-images.githubusercontent.com/20899121/158569754-e2060691-5927-406c-b836-6613c040c0dc.png)
 
 In this management background, you can realize the upload, download, and display of Android applications. For detailed usage, please refer to the AppHub User Manual.
 
@@ -461,30 +461,29 @@ At the same time, based on AppHub Repo, we have developed corresponding app stor
 
 AppHub Repo also provides customized support.
 
-## 4.3 Open architecture for data migration and cloud-side collaboration
-Based on WISE-IoTSuite/AppHub, Advantech has developed a cloud-side collaborative data path and opened a secondary open interface, which can quickly communicate android system-to-cloud solutions through appHub's open plug-in mechanism and cloud API. According to the business logic, quickly develop plug-ins, realize data to the cloud, AppHub cloud open Restful API, customer cloud program can quickly dock cloud data, to achieve data collection, analysis, and can reverse control of the device.
+## 4.3 Open architecture for data migration and end to cloud solution
+Based on WISE-IoTSuite/AppHub, Advantech has developed the end-to-cloud solution and opened API for the secondary development. Through AppHub open plug-in mechanism and rest API, it can quickly communicate the end-to-cloud solution of Android system. According to business logic, quickly develop plug-ins to transfer data for Android to the cloud Application. we opens restful API. Customer can quickly develop cloud soluiton base on AppHub API to get Android device data or control Android device from cloud.
 
-At present, this part of the function is still in development and testing, and it is expected that the trial version will be released in 2022 Q1 and the official version will be released in 2022 Q2.
+At present, these functions are still under development and testing. It is expected that the trial version will be released in 2022 Q1 and the official version will be released in 2022 Q2.
 
 # 5. Success Stories
-Advantech's industrial Android solutions have been widely used in various industrial scenarios such as smart retail, smart medical, in-vehicle, and industrial HMI. Here are a few of these use cases:
+Advantech's industrial Android solutions have been widely used in various industrial scenarios such as smart retail, smart medical, in-vehicle, and industrial HMI. Here are soem use cases:
 
 ## 5.1 Remote management of bedside tablets in hospital wards
 
 ![image](https://user-images.githubusercontent.com/20899121/158745852-80494a2d-f2a2-4f50-b0f3-82141665ea62.png)
 
-
 ![image](https://user-images.githubusercontent.com/20899121/158745426-6f97080a-0512-4234-8d3a-80e9da2f3b3f.png)
 
-## 5.2 Digital advertising device management and remote push
+## 5.2 Digital signage device management and vedio push
 
 ![image](https://user-images.githubusercontent.com/20899121/158745886-20103376-d694-4add-b846-4f62b0feef8b.png)
 
 ![image](https://user-images.githubusercontent.com/20899121/158745617-0ae0aa9e-b713-45a8-a0f0-fcfddb2020ee.png)
 
 # 6. Create a leading solution for Advantech Industrial Android
-Based on the above technical solutions, Advantech has an open and altruistic attitude, and hopes to work with partners to promote the development of Android and the application of various industries through the co-creation model, so that Advantech Industrial Android solutions will become the leading solution for Android in the industrial world. We also provide customized services, but need to be evaluated according to customer needs first.
+Based on the above technical solutions, Advantech has an open and altruistic attitude, and hopes to work with partners to promote the development of Android and the application of various industries through the co-creation model, so that Advantech Industrial Android solutions will become the leading solution for Android in the industrial feild. We also provide customized services, but need to be evaluated according to customer needs first.
 
-If you have any related needs, or want to know more about Advantech's Android solutions, please feel free to contact us:
+If you have any sugguestion, or want to know more about Advantech's Android solutions, please feel free to contact us:
 
-Email：jianfeng.dai@advantech.com.cn
+Email：jianfeng.dai@advantech.com.cn；weijw.lien@advantech.com.tw
