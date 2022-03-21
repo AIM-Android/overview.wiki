@@ -339,16 +339,16 @@ Regarding the detection of peripherals peripherals, it is possible to detect the
 
 ![image](https://user-images.githubusercontent.com/20899121/158552377-51ee71e1-de52-4f03-a230-afed8a9df3b6.png)
 
-On the App page, you can detect the current operation of each APP, CPU and memory occupancy and other information.
+On the App page, you can detect the current status of each APP, include CPU and memory occupancy and other information.
 
 ![image](https://user-images.githubusercontent.com/20899121/158552377-51ee71e1-de52-4f03-a230-afed8a9df3b6.png)
 
-The anomaly detection tool also provides the setting of detection rules, and after setting the detection rules, if there is an abnormality, there will be a warning message:
+The DevcieChecking tool also provides the setting of detection rules, and after setting the detection rules, if there is an abnormality, there will show a warning message:
 
 The detection rules for CPU, memory, network, etc. are set as follows:
 ![image](https://user-images.githubusercontent.com/20899121/158552442-123016e8-eee6-4f2d-a4ff-06731ebc26f0.png)
 
-Peripherals, App application detection rules set as shown below, you can set the USB peripherals and App applications that need to be monitored, when the peripherals are disconnected or the APP is stopped, an alarm message will occur.
+Peripherals, App application detection rules set as shown below, you can set the USB peripherals and App applications that need to be monitored, when the peripherals are disconnected or the App is stopped, an alarm message will occur.
 
 ![image](https://user-images.githubusercontent.com/20899121/158552510-6b2fd24c-5bce-4a77-b275-09aab1fe3a7f.png)
 
@@ -420,12 +420,12 @@ AppHub management software, based on browser access, through the browser, you ca
 
 ![image](https://user-images.githubusercontent.com/20899121/158569541-13150f19-9c59-4d06-9236-7bb2d57f33e7.png)
 
-AppHub server can delploy on Advantech WISE-PaaS Pulic cloud, private cloud, alibaba cloud, Azure cloud or on-premise server, you can buy license from:
+AppHub server can delploy on Advantech WISE-PaaS Pulic cloud, private cloud, Alibaba cloud, Azure cloud or on-premise server, you can buy license from:
 [Advantech  Marketplace](https://wise-paas.advantech.com/en-us/marketplace/product/advantech.wise-paas-apphub)
 AppHub also open restful API for third part integration, and there are currently a number of Advantech internal teams start to integrate AppHub funciton to their own team's solutions.
 
 4.2 Private App Store：AppHub Repo
-Advantech offers THE WISE-IoTSuite/AppHub Repo solution that manages various software application packages for Windows, Linux and Android platforms.
+Advantech offers The WISE-IoTSuite/AppHub Repo solution that manages various software application packages for Windows, Linux and Android platforms.
 
 AppHub Repo can be used as an private Android software app store, administrators can upload Apps through the background management to the software App store. The Store can Manage the software. The upload operation is simply described as follows:
 
