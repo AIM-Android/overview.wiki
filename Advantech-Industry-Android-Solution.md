@@ -207,66 +207,63 @@ Devicestaging Mobile App can set the options same as web settings, but do not ne
 
 After complete the settings on Devicestaging App, these settings can be quickly transmitted to the Android device side by scanning the QR code in Android device and then taking effect on the device side immediately. Similarly, the user on the device side cannot change these settings. At the same time, the Devicestaging application can also save these setting, and when needed, they can call up the configuration file and directly configure it to the other devices that needs security setting.
 
-### 3.2.3 Open secondary development interface
-If customers feel that neither of the above configuration tools is very satisfactory, or want to integrate configuration functions into their own solutions, they can also choose to develop proprietary configuration tool software. SecurePolicySetting provides an SDK development package, using which customers can develop configuration tools that meet their own needs, and can also manipulate SecurePolicySetting to achieve device security configuration purposes.
+### 3.2.3 Open development interface
+If customers want to integrate configuration functions into their own solutions, they can also choose to develop their own configuration tool base on our open API. SecurePolicySetting provides an SDK package, using which customers can develop configuration tools to meet their own needs.
 
 ### 3.2.4 Application Scenarios
-SecurePolicySetting focuses on device settings, and according to the current software architecture, it supports single and batch item setting scenarios. However, combined with user scenarios, we recommend file-based (batch item) device configuration or customized EMM (enterprise mobility management) enterprise management solutions.
-
-The so-called file-based configuration means that customers can first analyze their own needs and list specific configuration requirements; secondly, use DeviceStaging/AppHub to combine different configuration items and create corresponding configuration files; and finally send the planned configuration files to the target device group without discrimination after processing, so as to achieve unified setting management of devices in the jurisdiction.
-
-In the EMM solution, we can customize the system for customers, and pre-install SecurePolicySetting, preset configuration files, and enforce the relevant settings after the first boot of the device, so that all devices can be guaranteed to have the same configuration during the use stage, avoiding equipment users from operating on the device that the enterprise does not allow, which is more secure for enterprise management equipment. At present, SecurePolicySetting has supported more than 30 settings, and more settings are being unlocked, and customers interested in enterprise device management in the future can use the SecurePolicySetting EMM solution to achieve more functions.
+SecurePolicySetting focuses on device settings. According to the current software architecture, it supports single item and batch item setting scenarios. However, in combination with user scenarios, we recommend a file-based (batch item) device configuration method or a customized EMM (Enterprise Mobility Management) enterprise-level management solution.
+The so-called file configuration means that customers can first analyze their own needs and list specific configuration requirements; secondly, use the DeviceStaging or AppHub combination to match different configuration items, and create corresponding configuration files; finally, the planned configuration files are processed indiscriminately. Send it to the target device group to achieve unified setting and management of the devices within the jurisdiction.
+In the EMM solution, we can customize the system for customers, and pre-install SecurePolicySetting, preset configuration files, and enforce relevant settings after the device is powered on for the first time, so that all devices can be guaranteed to have the same configuration during the use phase, avoiding the need for equipment The user performs operations on the device that are not allowed by the enterprise, which is more secure for the enterprise to manage the device. At present, SecurePolicySetting has supported more than 30 settings, and more settings are being unlocked. In the future, customers who are interested in enterprise device management can use the SecurePolicySetting EMM solution to achieve more functions.
 
 ## 3.3 Kiosk setting management
 Kiosk management tool can set any application to start automaticly in full-screen when boot, Android system status bar and navigation bar will also be automatically hidden, if the device works in this mode, we are called Kiosk mode.
 
-In daily life, we can also see a lot of equipment working in Kiosk mode, such as: self-service machines, digital advertising machines, navigation equipment, ATMs, POS cash registers and so on. There are also some scenes that we usually do not see, if the factory production line, industrial automation site equipment, a version will also work in Kiosk mode, that is, boot to run business programs, rather than boot to the system desktop.
+In daily life, we can also see a lot of device working in Kiosk mode, such as: self-service machines, digital signage, navigation device, ATM, POS device and so on. There are also some scenes that we usually do not see, if the factory, industrial automation device will also work in Kiosk mode, that is, Run the automation program immediately after booting , rather than boot to the system desktop.
 
-Kiosk management software function: that is, you can set the guest's third-party App to become a kiosk APP, automatically start the app after booting, the general kiosk application scenario has higher security requirements, so you want to exit the kiosk mode, An administrator is required to enter the correct password to exit.
+Kiosk management software function: You can set the any App as a kiosk APP, that is, the kiosk App will automatically start after booting in full screen. Because kiosk application scenario requirement higher security, so if you want to exit the kiosk mode, the password is required to enter to exit this kiosk mode.
 
 Functions and benefits of Advantech kiosk management solution:
 
 * You can set any APP application to kiosk boot automatic full-screen launch application, automatically hide the status bar and navigation bar
-* Provides a Web browser-based Kiosk application that can be made into a whitelist for WEB application URL access
-* l For management tools, passwords can be set according to needs;
-* l You can disable uninstallation and install App applications;
-* l You can set the whitelist of the management App application;
-* l System parameters can be modified;
+* Provides a Web browser-based Kiosk application
+* For management tools, passwords can be set to enhanced security ;
+* Permission to uninstall or install App can be prohibited 
+* You can enable whitelist for App, only the App in whitelist can run;
 
 The main interface of the management tool is as follows:
 
 ![image](https://user-images.githubusercontent.com/20899121/158548501-f0e24739-d7f5-43a1-9d64-c590ce12171b.png)
 
-In the above figure, select the App you need to set to Kiosk mode to set it, and the selected App can start automatically full screen.
+In the above figure, You can easily select an app and set it as Kiosk APP, and then the App can start automatically in full screen.
 
-If you want to open the browser directly and visit a web page, we have built a webview component into the Kiosk management tool (Firefox, chrome and other browsers, can not automatically hide the browser's own menus, toolbars, navigation bars, etc., so it is impossible to do the real Kiosk). Through our built-in webview component, you can do a real web Kiosk, the relevant operations are as follows:
+If you want to open the browser directly when boot and visit a fixed webpage, we have built a webview component into the Kiosk management tool (Firefox, chrome and other browsers, can not automatically hide the browser's own menus, toolbars, navigation bars, etc., so it is impossible to do the real web Kiosk with these browsers). Through our built-in webview component, you can do a real web Kiosk, the operations are as follows:
 
-Webview URL, click WebStation Setup in the image below
+Webview URL, click WebStation App in the image below
 ![image](https://user-images.githubusercontent.com/20899121/158548549-989aba05-907b-4d1c-9b22-76d5bab933d8.png)
 
-Enter the web page that you want Webview to visit by default
+Enter the web page that you want Webview to visit by default:
 
 ![image](https://user-images.githubusercontent.com/20899121/158548604-48c78b7c-e5a1-442c-8869-7dcc9a7744e4.png)
 
-Select the WebStation icon and set it to the Kiosk app, and WebStation will display it in full screen and display the web page you just set up. Even after restarting, WebStation will automatically start full screen and display the webpage.
+Select the WebStation icon and set it to the Kiosk app, and WebStation will display it in full screen and display the web page you just set up. Even after restarting, WebStation will automatically start full screen and display this webpage.
 
 ![image](https://user-images.githubusercontent.com/20899121/158548641-3f4f8eb3-1d77-4305-aecb-0deb6cec7441.png)
 
-This is the effect of the display, you can open to, you can no longer see the Android desktop, nor can you see the status bar and navigation bar of the Android device.
+With kiosk management, you can no longer see the Android desktop, nor can you see the status bar and navigation bar of the Android device.
 
 ![image](https://user-images.githubusercontent.com/20899121/158548682-2a8cbfe1-7e3c-4526-949d-9ed7fb36eab4.png)
 
-You can also set other applications as Kiosk applications, such as setting third-party Firefox as a kiosk APP, select Firefox, click Lock & Launch, you can complete the setting:
+You can also set other applications as Kiosk applications, such as setting any third-party App as a kiosk APP, for examples ,set Firefox as kiosk App, select Firefox, click Lock & Launch, you can complete the setting:
 
 ![image](https://user-images.githubusercontent.com/20899121/158551397-3290f424-913c-49bf-9011-bc47a363bb69.png)
 
 ![image](https://user-images.githubusercontent.com/20899121/158551398-be191c81-3b38-4445-aeec-22346869f5c7.png)
 
-Once set, every time you boot it will automatically start full screen, so if you have to fall back to the desktop, do some operations, or modify the setting of another APP as Kiosk App, how to quit?
+after setting, every time you boot it will automatically start full screen, so if you have to show to the desktop, do some operations, or modify the setting of another APP as Kiosk App, how to quit?
 
 Exit kiosk mode-related operations:
 
-The gesture in the upper left corner of the screen, pulling from left to right, and lasting more than a second, triggers the handler that exits kiosk mode, bringing up a dialog box for entering the password.
+The gesture in the upper left corner of the screen, swipe from left to right, and lasting more than a second, triggers to exits kiosk mode, poping up a dialog box for entering the password.
 
 ![image](https://user-images.githubusercontent.com/20899121/158551445-bd6c8ab8-da79-44be-83c1-6d518ef69738.png)
 
@@ -274,7 +271,7 @@ Once you have entered the correct password, you can exit. Passwords can be set a
 
 ![image](https://user-images.githubusercontent.com/20899121/158551525-4c3d6a85-0626-496c-bc20-9a1f312ac94e.png)
 
-If you need to remotely set up and control the Kiosk mode of the device, we provide AppHub remote device management solutions to meet your needs, see Chapter 4 for details.
+If you need to remotely manage Kiosk mode of the device, we provide AppHub remote device management solutions to meet your needs, see Chapter 4 for details.
 
 ## 3.4 Remote Desktop
 Have you ever encountered the need to operate your Android device remotely? In fact, the general Android phone users, should not have such a demand, because the mobile phone is a personal private device, should not want someone can remotely connect to your mobile phone, but if there is an industrial Android device, in fact, the remote desktop this demand is still relatively common, with the remote desktop function, you can remotely operate the device, when there is a problem, you can also remotely solve the problem, when The Android system itself, there is no such function, and, as an industrial Android system, the security of remote desktops must also be considered, if you have such a need, it just so happens that the Advantech Industrial Android system has a built-in Android Agent, Android Agent /b22>This remote desktop feature is integrated.
