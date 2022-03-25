@@ -1,3 +1,4 @@
+[查看简体中文说明](https://github.com/AIM-Android/overview/wiki/%E7%A0%94%E5%8D%8E%E5%B7%A5%E4%B8%9AAndroid%E6%96%B9%E6%A1%88)
 # 1. Overview of Industrial Android
 The Android OS is already the most widely used operating system in the world today, in some consumer electronic products such as mobile phones and tablets, Android has become the most popular and widely used operating system due to its strong ecology, friendly UI, convenient control, extensive support for 5G, WIFI and other modules, as well as open source and free.In recent years, the industrial demand for Android system has also increased rapidly, and the Android system has been more and more widely used in industry-related products and domain, and its importance has become increasingly prominent, Especially in retail, industrial HMI, smart healthcare, logistics, the demand for industrial Android has exploded.
 
