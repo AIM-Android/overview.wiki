@@ -1,4 +1,4 @@
-[查看简体中文说明](https://github.com/AIM-Android/overview/wiki/%E7%A0%94%E5%8D%8E%E5%B7%A5%E4%B8%9AAndroid%E6%96%B9%E6%A1%88)
+English | [简体中文](https://github.com/AIM-Android/overview/wiki/%E7%A0%94%E5%8D%8E%E5%B7%A5%E4%B8%9AAndroid%E6%96%B9%E6%A1%88)
 # 1. Overview of Industrial Android
 The Android OS is already the most widely used operating system in the world today, in some consumer electronic products such as mobile phones and tablets, Android has become the most popular and widely used operating system due to its strong ecology, friendly UI, convenient control, extensive support for 5G, WIFI and other modules, as well as open source and free.In recent years, the industrial demand for Android system has also increased rapidly, and the Android system has been more and more widely used in industry-related products and domain, and its importance has become increasingly prominent, Especially in retail, industrial HMI, smart healthcare, logistics, the demand for industrial Android has exploded.
 
@@ -425,7 +425,7 @@ AppHub server can delploy on Advantech WISE-PaaS Pulic cloud, private cloud, Ali
 [Advantech  Marketplace](https://wise-paas.advantech.com/en-us/marketplace/product/advantech.wise-paas-apphub)
 AppHub also open restful API for third part integration, and there are currently a number of Advantech internal teams start to integrate AppHub funciton to their own team's solutions.
 
-4.2 Private App Store：AppHub Repo
+## 4.2 Private App Store：AppHub Repo
 Advantech offers The WISE-IoTSuite/AppHub Repo solution that manages various software application packages for Windows, Linux and Android platforms.
 
 AppHub Repo can be used as an private Android software app store, administrators can upload Apps through the background management to the software App store. The Store can Manage the software. The upload operation is simply described as follows:
@@ -441,7 +441,9 @@ At the same time, based on AppHub Repo, we have developed corresponding App stor
 * On the device side, there is also an App store client and user can install, update App in App store client.
 * With AppHub Manager, user can do OTA from server side.
 * With security policy settings, AppHub Repo can be used as the only App installation source for the device, making the device more secure.
-* AppHub Repo can also be used as a publishing platform for Android App, new App can be released to these repo and then customers can subscribe to the corresponding products, when uploading new versions App, customers can automatically receive update notifications and then can download it.
+* AppHub Repo can also be used as a publishing platform for Android App, new App can be released to these repo and then customers can subscribe to the corresponding products, when uploading new versions App, customers can automatically receive update notifications and then can download it.<br>
+
+[More Information about AppHub Repo](https://docs.wise-paas.advantech.com/en/Guides_and_API_References/ApplicationServices/1611826936336928113/1613469269483084392/v1.0.1)
 
 ## 4.3 Open architecture for data migration and end to cloud solution
 Based on WISE-IoTSuite/AppHub, Advantech has developed the end-to-cloud solution and opened API for the secondary development. Through AppHub open plug-in mechanism and rest API, it can quickly communicate the end-to-cloud solution of Android system. According to business logic, quickly develop plug-ins to transfer data for Android to the cloud Application. we opens restful API. Customer can quickly develop cloud soluiton base on AppHub API to get Android device data or control Android device from cloud.
