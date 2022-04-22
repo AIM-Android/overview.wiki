@@ -96,7 +96,8 @@ https://github.com/cepr/android-serialport-api
 其实，Google官方也有意识到了这些企业相关需求，面向企业Android应用场景，推出了企业安全相关的AER认证和企业移动管理EMM方案，研华SecurePolicySetting方案，正是基于google安全方案的一个实现，且基于该方案的设备，无需通过Google的GMS，AER相关认证即可实现相关安全配置，节约了大量人力，物力和财力，另外，在中国大陆等一些无法使用Google服务的地域，将无法使用Google相关方案，研华SecurePolicySetting，它不仅可以对Android设备进行通用设定、系统设定，最关键的是它可以进行设备企业管理级别的安全设定，这些安全设定是标准的settings app所无法完成的。SecurePolicySetting应用可以通过特殊方式获得Device Owner权限从而成为DPC应用，之后它可以对Android设备进行高级别的设定，从而限制设备使用者对设备操纵的范围，提升设备安全，例如：SecurePolicySetting可以禁止设备的蓝牙、GPS、相机能力；可以限制USB传输的能力；可以将设备锁定到目标WIFI；可以对锁屏密码、屏幕休眠时长、时间与时区、锁屏通知进行限制等等，这些能力可以结合具体的应用场景组合延展出个性化的企业设备管理方案。
 
 一台Android设备上，研华SecurePolicySetting添加的设定是无法由设备持有者或者其它软件进行更改的，只有管理员可以在后台借助其它软件进行更改，这一特性保证了SecurePolicySetting设定项的安全性，不会被设备持有者更改，不会受到其它应用的篡改，也不会因reboot而失效，让设备完全由企业管理员进行管理，这也是“安全性”的体现之处。
-此外，SecurePolicySetting还可以结合研华AppHub远程设备管理软件，打造出Google提出的EMM企业级管理软件，非常适合于对企业设备安全要求较高的场景。后续提到的AppHub，就是对标Google EMM的软件方案，并以集成了远端进行安全设定的相关功能。
+此外，SecurePolicySetting还可以结合研华AppHub远程设备管理软件，打造出Google提出的EMM企业级管理软件，非常适合于对企业设备安全要求较高的场景。后续提到的AppHub，就是对标Google EMM的软件方案，并以集成了远端进行安全设定的相关功能。<br>
+[研华工业Android安全配置管理视频介绍](https://www.bilibili.com/video/BV1fT4y1a7s1/)
 
 ### 3.2.1设定内容
 研华企业安全设定可以设定很多安全选项，并还在持续增加和完善中，目前已支持如下安全设定项：
