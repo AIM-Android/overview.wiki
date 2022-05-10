@@ -1,9 +1,13 @@
 [AppHub is Advantech EMM soltion](https://github.com/EdgeSolution/AppHub/blob/main/README.md) benchmarking [Google AER](https://androidenterprisepartners.withgoogle.com/glossary/emm/#)
 
+![image](https://user-images.githubusercontent.com/20899121/167535128-768041a1-a376-43c4-8b6d-4ca95586ba9d.png)
+
+
 Advantech AppHub solution allow organizations to manage their Android devices through a wide range of features. We providing comprehensive mobility management for a specific enterprise deployment, including BYOD, company-owned devices, and dedicated-use scenarios.
 
-Apphub managed devices do not need to pass GMS and aer certification, and can be easily and quickly ported into diversified industrial devices. But at the same time, it cause that AppHub is impossible to use Google play, so we provide an Advantech private App Store (AppHub Repo) to replace Google play for App management, App deployment and OTA,etc.
+Apphub managed devices do not need to pass GMS and AER certification, so can be easily and quickly ported into diversified industrial devices. But at the same time, it cause that AppHub is impossible to use Google play, so we provide an Advantech private App Store (AppHub Repo) to replace Google play for App management, App deployment and OTA,etc.
 
+**AppHub provide the following features for Android Management and secuirty setting(We continue to add more features) :**<br>
 <table>
 	<tr>
 	    <th>classification</th>
