@@ -1,14 +1,18 @@
-[AppHub is Advantech EMM soltion](https://github.com/EdgeSolution/AppHub/blob/main/README.md)
+[AppHub is Advantech EMM soltion](https://github.com/EdgeSolution/AppHub/blob/main/README.md) benchmarking [Google AER](https://androidenterprisepartners.withgoogle.com/glossary/emm/#)
+
+Advantech AppHub solution allow organizations to manage their Android devices through a wide range of features. We providing comprehensive mobility management for a specific enterprise deployment, including BYOD, company-owned devices, and dedicated-use scenarios.
+
+Apphub managed devices do not need to pass GMS and aer certification, and can be easily and quickly ported into diversified industrial devices. But at the same time, it cause that AppHub is impossible to use Google play, so we provide an Advantech private App Store (AppHub Repo) to replace Google play for App management, App deployment and OTA,etc.
 
 <table>
 	<tr>
 	    <th>classification</th>
 	    <th>Features</th>
-	    <th>Supported Status<br>√Supported<br>+Developing</th>
+	    <th>Supported Status<br>√:Supported<br>+:Developing<br>x:Unsupported</th>
   	    <th>Description</th>   
 	</tr >
 	<tr >
-	    <td rowspan="3">Device Setup Features</td>
+	    <td rowspan="5">Device Setup Features</td>
 	    <td>Download management app from Google Play</td>
 	    <td>√</td>
   	    <td>Download the EMM's management app from Google Play. Open the app and follow the enrollment instructions.</td> 
@@ -23,28 +27,148 @@
 	    <td>√</td>
 	    <td>Scan a QR code provided by the EMM to enroll a device from a device's setup wizard.</td>
 	</tr>
+	<tr>
+	    <td>Preconfigure devices with advanced zero-touch enrollment</td>
+	    <td>+</td>
+	    <td>Preconfigure devices using the Zero-touch enrollment portal. Advanced options allow you to pre-populate all registration details and ensure that enrollment is limited to specific accounts or domains.</td>
+	</tr>
+	<tr>
+	    <td>Configure a company-owned device with a work profile</td>
+	    <td>√</td>
+	    <td>Enroll a company-owned device with a work profile allowing for enhanced control of the device while guaranteeing privacy and enabling personal usage.</td>
+	</tr>
 	<tr >
-	    <td>Device Security Features</td>
+	    <td rowspan="6">Device Security Features</td>
+	    <td>Set lock screen restrictions</td>
+	    <td>√</td>
+  	    <td>Set the type of passcode (e.g. PIN/pattern/password) required to unlock a device and/or work profile (if applicable).</td> 
+	</tr>
+	<tr >
+	    <td>Set lock screen restrictions for work profiles</td>
+	    <td>√</td>
+  	    <td>Set the type of passcode (e.g. PIN/pattern/password) required to unlock a work profile.</td> 
+	</tr>
+	<tr >
+	    <td>Configure Smart Lock settings</td>
+	    <td>√</td>
+  	    <td>Enable or disable specific Smart Lock methods, such as trusted bluetooth devices, face recognition, or voice recognition.</td> 
+	</tr>
+	<tr >
+	    <td> Wipe and lock work data</td>
+	    <td>√</td>
+  	    <td>Remotely lock and wipe work data and apps.</td> 
+	</tr>
+	<tr >
+	    <td> Disable debugging</td>
+	    <td>√</td>
+  	    <td>Access to debugging mode and other features in Developer Options > Debugging is disabled by default.</td> 
+	</tr>
+	<tr >
+	    <td>Disable app installs from locations other than Google Play</td>
+	    <td>+</td>
+  	    <td>App installations from locations other than Google Play and OEM-approved sources are disabled by default.</td> 
+	</tr>
+	<tr >
+	    <td>Advantech private Appstore app management Features (benchmarking Google Play)</td>
 	    <td>Download management app from Google Play</td>
 	    <td>√</td>
   	    <td>Download the EMM's management app from Google Play. Open the app and follow the enrollment instructions.</td> 
 	</tr>
 	<tr >
-	    <td>Google Play app management Features</td>
-	    <td>Download management app from Google Play</td>
+	    <td rowspan="12">Device Management Features</td>
+	    <td>Set policies for permission requests</td>
 	    <td>√</td>
-  	    <td>Download the EMM's management app from Google Play. Open the app and follow the enrollment instructions.</td> 
+  	    <td>Set the default response (prompt, allow, or deny) to runtime permissions requested by work apps.</td> 
 	</tr>
 	<tr >
-	    <td>Device Management Features</td>
-	    <td>Download management app from Google Play</td>
+	    <td>Manage specific permission requests</td>
 	    <td>√</td>
-  	    <td>Download the EMM's management app from Google Play. Open the app and follow the enrollment instructions.</td> 
+  	    <td>Set the default responses to specific runtime permission requests from any work apps.</td> 
 	</tr>
 	<tr >
-	    <td>Device Usability Features</td>
-	    <td>Download management app from Google Play</td>
+	    <td>Remotely configure WiFi settings</td>
 	    <td>√</td>
-  	    <td>Download the EMM's management app from Google Play. Open the app and follow the enrollment instructions.</td> 
+  	    <td>Remotely deploy WiFi login details, including SSID and password, to a device.</td> 
+	</tr>
+	<tr >
+	    <td>Remotely configure certificate authenticated WiFi</td>
+	    <td>√</td>
+  	    <td>Remotely deploy WiFi settings to a device that include identity, certificates for client authorization, and CA certificates.</td> 
+	</tr>
+	<tr >
+	    <td>Block users from modifying WiFi settings</td>
+	    <td>√</td>
+  	    <td>Prevent users from creating new WiFi configurations or modifying existing corporate configurations.</td> 
+	</tr>
+	<tr >
+	    <td>Block users from uninstalling work apps</td>
+	    <td>√</td>
+  	    <td>Prevent users from uninstalling work apps or modifying work apps through Settings.</td> 
+	</tr>
+	<tr >
+	    <td>Block screen captures</td>
+	    <td>√</td>
+  	    <td>Prevent users from taking screenshots when using work apps.</td> 
+	</tr>
+	<tr >
+	    <td>Disable cameras for work apps</td>
+	    <td>√</td>
+  	    <td>Prevent work apps from using device cameras.</td> 
+	</tr>
+	<tr >
+	    <td>Remotely reboot devices</td>
+	    <td>√</td>
+  	    <td>Remotely reboot a device.</td> 
+	</tr>
+	<tr >
+	    <td>Manage system audio settings</td>
+	    <td>√</td>
+  	    <td>Control device audio features, including muting the device, preventing users from adjusting volume settings, and preventing users from unmuting the device microphone.</td> 
+	</tr>
+	<tr >
+	    <td>Manage system clock settings</td>
+	    <td>√</td>
+  	    <td>Control device clock and timezone settings. Prevent users from modifying automatic device settings.</td> 
+	</tr>
+	<tr >
+	    <td>Manage advanced dedicated device features</td>
+	    <td>√</td>
+  	    <td>Control granular dedicated device features, including disabling the device status bar, lock screen, and phone activity alerts (e.g. incoming calls, ongoing calls).</td> 
+	</tr>
+	<tr >
+	    <td rowspan="7">Device Usability Features</td>
+	    <td>Customize device setup UX</td>
+	    <td>√</td>
+  	    <td>Set the color, logo, and terms and conditions displayed during device or work profile setup</td> 
+	</tr>
+	<tr >
+	    <td>Add corporate branding to devices</td>
+	    <td>√</td>
+  	    <td>Customize a device (e.g. wallpaper, primary user icon) with corporate branding.</td> 
+	</tr>
+	<tr >
+	    <td> Lock apps to dedicated device screens</td>
+	    <td>√</td>
+  	    <td>Lock an app (or apps) to the screen of a dedicated device, and ensure that users can't exit the app.</td> 
+	</tr>
+	<tr >
+	    <td>Set default apps for specific activities</td>
+	    <td>√</td>
+  	    <td>Set the default app for specific activities. For example, choose the default browser for opening web links.</td> 
+	</tr>
+	<tr >
+	    <td>Retrieve device MAC addresses</td>
+	    <td>√</td>
+  	    <td>Remotely retrieve device MAC addresses.</td> 
+	</tr>
+	<tr >
+	    <td>Customize dedicated devices screens</td>
+	    <td>√</td>
+  	    <td>Prevent system updates from installing on a device during specified freeze periods.</td> 
+	</tr>
+	<tr >
+	    <td>Freeze system updates</td>
+	    <td>√</td>
+  	    <td>Control whether system features such as the home button, status bar, and notifications are shown when a dedicated device is locked to a single app or set of apps.</td> 
 	</tr>
 </table>
