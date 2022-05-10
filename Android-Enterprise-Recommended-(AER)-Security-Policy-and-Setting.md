@@ -180,9 +180,9 @@ Apphub managed devices do not need to pass GMS and AER certification, so can be 
 
 ## Configure AER Features remotely by AppHub
 
-![image](https://user-images.githubusercontent.com/20899121/167571975-9323f449-509b-4947-ad02-9c90e0068013.png)
+![image](https://user-images.githubusercontent.com/20899121/167576895-79c85a2b-e270-48b6-aa1c-b6bdf79f390a.png)
 
-![image](https://user-images.githubusercontent.com/20899121/167571843-e98eefd7-48fb-4406-ae6d-055a3e0b4bbb.png)
+![image](https://user-images.githubusercontent.com/20899121/167576981-8abb3857-0412-48c0-871c-fc89cc5680f7.png)
 
 ## Configure AER  Features by mobile App
 Scan QR code to config AER Feature
