@@ -1,4 +1,4 @@
-[AppHub is Advantech EMM soltion](https://github.com/EdgeSolution/AppHub/blob/main/README.md) benchmarking [Google AER](https://androidenterprisepartners.withgoogle.com/glossary/emm/#)
+## [AppHub is Advantech EMM soltion](https://github.com/EdgeSolution/AppHub/blob/main/README.md) benchmarking [Google AER](https://androidenterprisepartners.withgoogle.com/glossary/emm/#)
 
 ![image](https://user-images.githubusercontent.com/20899121/167535128-768041a1-a376-43c4-8b6d-4ca95586ba9d.png)
 
@@ -7,7 +7,8 @@ Advantech AppHub solution allow organizations to manage their Android devices th
 
 Apphub managed devices do not need to pass GMS and AER certification, so can be easily and quickly ported into diversified industrial devices. But at the same time, it cause that AppHub is impossible to use Google play, so we provide an Advantech private App Store (AppHub Repo) to replace Google play for App management, App deployment and OTA,etc.
 
-**AppHub provide the following features for Android Management and secuirty setting(We continue to add more features) :**<br>
+## Advantech AER features for Android Management and secuirty setting
+(We continue to add more features) 
 <table>
 	<tr>
 	    <th>classification</th>
@@ -176,3 +177,23 @@ Apphub managed devices do not need to pass GMS and AER certification, so can be 
   	    <td>Control whether system features such as the home button, status bar, and notifications are shown when a dedicated device is locked to a single app or set of apps.</td> 
 	</tr>
 </table>
+
+## Configure AER Features remotely by AppHub
+
+![image](https://user-images.githubusercontent.com/20899121/167571975-9323f449-509b-4947-ad02-9c90e0068013.png)
+
+![image](https://user-images.githubusercontent.com/20899121/167571843-e98eefd7-48fb-4406-ae6d-055a3e0b4bbb.png)
+
+## Configure AER  Features by mobile App
+Scan QR code to config AER Feature
+* Network-related settings
+
+![image](https://user-images.githubusercontent.com/20899121/158547436-8699296f-50ff-4ae6-91ae-020f1e0c71be.png)
+
+* System-related settings
+
+![image](https://user-images.githubusercontent.com/20899121/158547556-4ca41d9e-9977-4549-9e23-1384f8c62dfa.png)
+
+* Security-related settings
+
+![image](https://user-images.githubusercontent.com/20899121/158547642-db49d4ff-3ebd-427f-aeec-f1c814a7e910.png)
