@@ -16,42 +16,22 @@ Apphub managed devices do not need to pass GMS and AER certification, so can be 
 	    <th>Supported Status<br>√:Supported<br>+:Developing<br>x:Unsupported</th>
   	    <th>Description</th>   
 	</tr >
+    <tr >
+        <td rowspan="1">Device Setup Features</td>
+        <td>Preset EMM application</td>
+        <td>+</td>
+        <td>The Advantech's EMM app will preset into system image, we don't need to download EMM app in setup wizard.</td> 
+	</tr>	
 	<tr >
-	    <td rowspan="5">Device Setup Features</td>
-	    <td>Download management app from Google Play</td>
-	    <td>√</td>
-  	    <td>Download the EMM's management app from Google Play. Open the app and follow the enrollment instructions.</td> 
-	</tr>
-	<tr>
-	    <td>Enter a token in the setup wizard</td>
-	    <td>√</td>
-	    <td>Enter a token provided by your EMM in a device's setup wizard.</td>
-	</tr>
-	<tr>
-	    <td>Transfer setup details via QR code</td>
-	    <td>√</td>
-	    <td>Scan a QR code provided by the EMM to enroll a device from a device's setup wizard.</td>
-	</tr>
-	<tr>
-	    <td>Preconfigure devices with advanced zero-touch enrollment</td>
-	    <td>+</td>
-	    <td>Preconfigure devices using the Zero-touch enrollment portal. Advanced options allow you to pre-populate all registration details and ensure that enrollment is limited to specific accounts or domains.</td>
-	</tr>
-	<tr>
-	    <td>Configure a company-owned device with a work profile</td>
-	    <td>√</td>
-	    <td>Enroll a company-owned device with a work profile allowing for enhanced control of the device while guaranteeing privacy and enabling personal usage.</td>
-	</tr>
-	<tr >
-	    <td rowspan="6">Device Security Features</td>
+	    <td rowspan="10">Device Security Features</td>
 	    <td>Set lock screen restrictions</td>
 	    <td>√</td>
   	    <td>Set the type of passcode (e.g. PIN/pattern/password) required to unlock a device and/or work profile (if applicable).</td> 
 	</tr>
 	<tr >
-	    <td>Set lock screen restrictions for work profiles</td>
+	    <td>Set advanced passcode restrictions</td>
 	    <td>√</td>
-  	    <td>Set the type of passcode (e.g. PIN/pattern/password) required to unlock a work profile.</td> 
+  	    <td>Set passcode quality, length, complexity, and timeout requirements for each lock screen on a device.</td> 
 	</tr>
 	<tr >
 	    <td>Configure Smart Lock settings</td>
@@ -60,7 +40,7 @@ Apphub managed devices do not need to pass GMS and AER certification, so can be 
 	</tr>
 	<tr >
 	    <td> Wipe and lock work data</td>
-	    <td>√</td>
+	    <td>+</td>
   	    <td>Remotely lock and wipe work data and apps.</td> 
 	</tr>
 	<tr >
@@ -69,35 +49,39 @@ Apphub managed devices do not need to pass GMS and AER certification, so can be 
   	    <td>Access to debugging mode and other features in Developer Options > Debugging is disabled by default.</td> 
 	</tr>
 	<tr >
-	    <td>Disable app installs from locations other than Google Play</td>
+	    <td>Disable app installs from locations other than AppHub Repo</td>
 	    <td>+</td>
-  	    <td>App installations from locations other than Google Play and OEM-approved sources are disabled by default.</td> 
+  	    <td>App installations from locations other than AppHub Repo and OEM-approved sources are disabled by default.</td> 
 	</tr>
+    <tr >
+        <td>Block users from escaping locked down devices</td>
+        <td>+</td>
+        <td>Block users from escaping locked down dedicated devices to enable other actions.</td> 
+    </tr>
+    <tr >
+        <td>Check device integrity</td>
+        <td>+</td>
+        <td>Validate device integrity to help determine whether a device has been tampered with or otherwise modified. Set up automated rules (e.g. wipe corporate data) if validation fails.</td> 
+    </tr>
+    <tr >
+        <td>Block external data transfers</td>
+        <td>+</td>
+        <td>Lock down hardware elements (e.g. NFC beam, external media, USB storage) to prevent users from sharing or transferring work data.</td> 
+    </tr>
+    <tr >
+        <td>Access security logs</td>
+        <td>+</td>
+        <td>View and export security logs for a given device and time window.</td> 
+    </tr>
 	<tr >
-	    <td>Advantech private Appstore app management Features (benchmarking Google Play)</td>
-	    <td>Download management app from Google Play</td>
-	    <td>√</td>
-  	    <td>Download the EMM's management app from Google Play. Open the app and follow the enrollment instructions.</td> 
-	</tr>
-	<tr >
-	    <td rowspan="12">Device Management Features</td>
-	    <td>Set policies for permission requests</td>
-	    <td>√</td>
-  	    <td>Set the default response (prompt, allow, or deny) to runtime permissions requested by work apps.</td> 
-	</tr>
-	<tr >
-	    <td>Manage specific permission requests</td>
-	    <td>√</td>
-  	    <td>Set the default responses to specific runtime permission requests from any work apps.</td> 
-	</tr>
-	<tr >
+	    <td rowspan="11">Device Management Features</td>
 	    <td>Remotely configure WiFi settings</td>
 	    <td>√</td>
   	    <td>Remotely deploy WiFi login details, including SSID and password, to a device.</td> 
 	</tr>
 	<tr >
 	    <td>Remotely configure certificate authenticated WiFi</td>
-	    <td>√</td>
+	    <td>+</td>
   	    <td>Remotely deploy WiFi settings to a device that include identity, certificates for client authorization, and CA certificates.</td> 
 	</tr>
 	<tr >
@@ -106,8 +90,13 @@ Apphub managed devices do not need to pass GMS and AER certification, so can be 
   	    <td>Prevent users from creating new WiFi configurations or modifying existing corporate configurations.</td> 
 	</tr>
 	<tr >
-	    <td>Block users from uninstalling work apps</td>
+	    <td>Block location sharing</td>
 	    <td>√</td>
+  	    <td>Prevent users from sharing location.</td> 
+	</tr>
+	<tr >
+	    <td>Block users from uninstalling work apps</td>
+	    <td>+</td>
   	    <td>Prevent users from uninstalling work apps or modifying work apps through Settings.</td> 
 	</tr>
 	<tr >
@@ -116,9 +105,9 @@ Apphub managed devices do not need to pass GMS and AER certification, so can be 
   	    <td>Prevent users from taking screenshots when using work apps.</td> 
 	</tr>
 	<tr >
-	    <td>Disable cameras for work apps</td>
+	    <td>Disable cameras</td>
 	    <td>√</td>
-  	    <td>Prevent work apps from using device cameras.</td> 
+  	    <td>Prevent the use of device cameras.</td> 
 	</tr>
 	<tr >
 	    <td>Remotely reboot devices</td>
@@ -137,28 +126,23 @@ Apphub managed devices do not need to pass GMS and AER certification, so can be 
 	</tr>
 	<tr >
 	    <td>Manage advanced dedicated device features</td>
-	    <td>√</td>
+	    <td>+</td>
   	    <td>Control granular dedicated device features, including disabling the device status bar, lock screen, and phone activity alerts (e.g. incoming calls, ongoing calls).</td> 
 	</tr>
 	<tr >
-	    <td rowspan="7">Device Usability Features</td>
-	    <td>Customize device setup UX</td>
-	    <td>√</td>
-  	    <td>Set the color, logo, and terms and conditions displayed during device or work profile setup</td> 
-	</tr>
-	<tr >
-	    <td>Add corporate branding to devices</td>
-	    <td>√</td>
-  	    <td>Customize a device (e.g. wallpaper, primary user icon) with corporate branding.</td> 
+	    <td rowspan="5">Device Usability Features</td>
+	    <td>Set custom lock screen messages</td>
+	    <td>+</td>
+  	    <td>Set a custom message to display on a device's lock screens.</td> 
 	</tr>
 	<tr >
 	    <td> Lock apps to dedicated device screens</td>
-	    <td>√</td>
+	    <td>+</td>
   	    <td>Lock an app (or apps) to the screen of a dedicated device, and ensure that users can't exit the app.</td> 
 	</tr>
 	<tr >
 	    <td>Set default apps for specific activities</td>
-	    <td>√</td>
+	    <td>×</td>
   	    <td>Set the default app for specific activities. For example, choose the default browser for opening web links.</td> 
 	</tr>
 	<tr >
@@ -168,15 +152,37 @@ Apphub managed devices do not need to pass GMS and AER certification, so can be 
 	</tr>
 	<tr >
 	    <td>Customize dedicated devices screens</td>
-	    <td>√</td>
-  	    <td>Prevent system updates from installing on a device during specified freeze periods.</td> 
-	</tr>
-	<tr >
-	    <td>Freeze system updates</td>
-	    <td>√</td>
+	    <td>+</td>
   	    <td>Control whether system features such as the home button, status bar, and notifications are shown when a dedicated device is locked to a single app or set of apps.</td> 
 	</tr>
+    <tr >
+	    <td rowspan="5">Advantech's private Appstore app management Features (benchmarking Google Play)</td>
+	    <td>Managed AppHub Repo web console</td>
+	    <td>√</td>
+  	    <td>Use the AppHub Repo web console to view, delete, upload, download apps and system images.</td> 
+	</tr>
+    <tr >
+	    <td>Managed AppHub Repo Store on devices </td>
+	    <td>√</td>
+  	    <td>Use the AppHub Repo Store app to install and update apps from AppHub Repo.</td> 
+	</tr>
+    <tr >
+	    <td>Silently distribute apps by AppHub web console</td>
+	    <td>√</td>
+  	    <td>Install, update, and uninstall apps silently by AppHub web console which get apps from AppHub Repo.</td> 
+	</tr>
+    <tr >
+	    <td>Silently update system images by AppHub web console</td>
+	    <td>√</td>
+  	    <td>Update system images silently by AppHub web console which get images from AppHub Repo.</td> 
+	</tr>
+    <tr >
+        <td>Distribute any files by AppHub web console</td>
+        <td>√</td>
+        <td>Distribute any files by AppHub web console which get files from AppHub Repo.</td> 
+    </tr>
 </table>
+
 
 ## Configure AER Features remotely by AppHub
 
